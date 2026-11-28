@@ -634,54 +634,97 @@ proxies:
     path: /path/1704188270531
 - alterId: 0
   cipher: auto
-  name: 19|加拿大 017
+  name: 19|加拿大 019
+  network: ws
+  port: 443
+  server: hohm.microsoft.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
+  ws-opts:
+    headers:
+      Host: hohm.microsoft.com
+    path: /9JZFDTKE
+- alterId: 0
+  cipher: auto
+  name: 19|加拿大 020
+  network: ws
+  port: 80
+  server: 165.154.246.71
+  skip-cert-verify: true
+  type: vmess
+  uuid: 13581ae8-65c9-4fbe-9c78-77fac9ca503a
+  ws-opts:
+    headers:
+      Host: 165.154.246.71
+    path: ?ed=2048
+- alterId: 0
+  cipher: auto
+  name: 19|加拿大 021
+  network: ws
+  port: 443
+  server: tw-1.qwqjsq.top
+  skip-cert-verify: true
+  type: vmess
+  uuid: b0543a3b-d690-3ed9-9a81-f24f852e74f7
+  ws-opts:
+    headers:
+      Host: tw-1.qwqjsq.top
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 19|加拿大 022
+  network: ws
+  port: 80
+  server: 165.154.246.107
+  skip-cert-verify: true
+  type: vmess
+  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
+  ws-opts:
+    headers:
+      Host: tms.dingtalk.com
+    path: /
+- name: 19|加拿大 023
+  network: xhttp
+  port: 443
+  server: 104.234.135.88
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0aec6598-7fb5-44e6-bff7-a4d550117830
+- name: 19|加拿大 024
+  network: tcp
+  port: 1003
+  server: 142.132.140.143
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0e6cd6ca-fba2-4b86-923c-f0a021f7ad15
+- name: 19|加拿大 025
+  network: tcp
+  port: 443
+  server: 184.107.106.68
+  servername: lizca2.footballfantasyforum.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 716426fa-bcb7-4eb9-b460-36399ebf740d
+- alterId: 0
+  cipher: auto
+  name: 19|加拿大 026
   network: tcp
   port: 22324
   server: 198.57.27.212
   skip-cert-verify: true
   type: vmess
   uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- client-fingerprint: chrome
-  name: 19|加拿大 018
-  network: tcp
-  port: 443
-  server: 142.132.161.197
-  servername: followme.amin-1.ir
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2f5e1739-8007-4f66-9ea6-577f0e574976
-- client-fingerprint: chrome
-  flow: ''
-  name: 19|加拿大 019
-  network: ws
-  port: 15801
-  server: 142.171.156.182
-  servername: kejiland.freewarp.eu.org
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b65f4df7-f6af-42b2-877a-cef33f21675e
-  ws-opts:
-    headers:
-      Host: kejiland.freewarp.eu.org
-    path: /snippets/ip=proxyip.fxxk.dedyn.io:443?ed=2560
-- name: 20|🇨🇦[www.v2nodes.com] vless-CA
-  network: ws
-  port: 8080
-  server: www.gov.se
-  servername: www.gov.se
-  tls: false
-  type: vless
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  ws-opts:
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-    path: /
 - cipher: aes-256-gcm
   name: 20|🇨🇦[www.v2nodes.com] ss-CA-1559...
   password: zDNVedRFPQexG9v
@@ -726,8 +769,266 @@ proxies:
 - name: '20|🇨🇦[www.v2nodes.com] trojan-CA-... #1'
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
+  server: 216.152.147.79
+  skip-cert-verify: false
+  sni: blog.connectingpeoplewithgreatjobs.com
+  type: trojan
+- name: '20|🇨🇦[www.v2nodes.com] trojan-CA-... #2'
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
   server: 216.152.147.74
   type: trojan
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 24|🔷68@oneclickvpnkeys\n
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
+    short-id: f98843107912e782
+  server: 209.200.246.148
+  servername: www.cloudflare.com
+  tls: false
+  type: vless
+  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+- name: 24|🔷100@oneclickvpnkeys
+  network: tcp
+  port: 21004
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+  server: 103.106.229.177
+  servername: www.cloudflare.com
+  tls: false
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 24|v2go | 🇨🇦 CA | VLESS | 439
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
+    short-id: 15affa0af66dfc79
+  server: 130.12.242.106
+  servername: deepl.com
+  tls: false
+  type: vless
+  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+  ws-opts:
+    headers:
+      Host: '%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 24,25|🇭🇰 香港3|@ripaojiedian
+  network: tcp
+  port: 28418
+  reality-opts:
+    public-key: mfxE6lW_fuPZKWtrySdTx9HOh0vtX3-7aMiYDCh2YCA
+    short-id: ddd21e20
+  server: 38.207.172.59
+  servername: op.gg
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e6552569-97ce-430c-a324-53ad1c546e05
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 24|v2go | 🇨🇦 CA | VLESS | 485
+  network: tcp
+  port: 2093
+  reality-opts:
+    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
+    short-id: 8a9725533854a7e8
+  server: 185.71.216.95
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 24|🇨🇦232496 | ⚡️Telegram = t.me/S...
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: snip.edgeoneai.cc.cd
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+  ws-opts:
+    headers:
+      Host: snip.edgeoneai.cc.cd
+    path: '%2F%3FTelegram---%40MTMVPN---%40MTMVPN---%40MTMVPN---%40MTMVPN'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 24|🇨🇦232498 | ⚡️Telegram = t.me/S...
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  servername: lucasjow.us.ci
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: e6df2095-a73c-4043-8693-8d5a03686870
+  ws-opts:
+    headers:
+      Host: lucasjow.us.ci
+    path: '%2Fcart%2Fdocs%2Fwww%2Fproxyip%3Fed'
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  name: '24|F&F 🌐 Anycast-IP | 🇸🇪 🇺🇸 | [BL... #1'
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  servername: freeceshi6.frii.site
+  tls: true
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    headers:
+      Host: freeceshi6.frii.site
+    path: '%2Fproxyip'
+- alpn:
+  - http/1.1
+  name: 24|🇨🇦232529 | ⚡️Telegram = t.me/S...
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: edgetunnel-4uw.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: fdc48be3-a615-41ac-8bd1-ed844c931048
+  ws-opts:
+    headers:
+      Host: edgetunnel-4uw.pages.dev
+    path: '%2Ffp%3Dchrome'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 24|🇨🇦232535 | ⚡️Telegram = t.me/S...
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: lucasjow.us.ci
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: e6df2095-a73c-4043-8693-8d5a03686870
+  ws-opts:
+    headers:
+      Host: lucasjow.us.ci
+    path: '%2Fcart%2Fdocs%2Fwww%2Fproxyip'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 24|🇨🇦232539 | ⚡️Telegram = t.me/S...
+  network: ws
+  port: 443
+  server: 172.67.182.80
+  servername: F2aU50vwmIGE9oFtda.netIZO14.WOrkErs.Dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 0050dd81-65fb-439c-abf6-c4c609205c44
+  ws-opts:
+    headers:
+      Host: f2au50vwmige9oftda.netizo14.workers.dev
+    path: '%2Fvl%2Fe0BN8sjMhlKHJo6UNGRwuI3kOb1I%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET%3Fed'
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  name: 24|F&F CA 🇨🇦 | @Raydikalx | 618D6...
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  servername: freeceshi6.frii.site
+  tls: true
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    headers:
+      Host: freeceshi6.frii.site
+    path: '%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D512'
+- alpn:
+  - http/1.1
+  name: 24|🇨🇦232571 | ⚡️Telegram = t.me/S...
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: snapp.matialz.ir
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 06278d74-9385-42e8-be1b-49c78ebc49ea
+  ws-opts:
+    headers:
+      Host: snapp.matialz.ir
+    path: '%2Fpgcfws-d7k'
+- client-fingerprint: unsafe
+  name: 24|CA加拿大(v2clash.blog 2026-11.26更...
+  network: ws
+  port: 443
+  server: 172.64.149.88
+  servername: top-e4s.pages.dev
+  tls: true
+  type: vless
+  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+  ws-opts:
+    headers:
+      Host: top-e4s.pages.dev
+    path: '%2F'
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '24|CA加拿大(v2clash.blog 2026-11.26更... #1'
+  network: ws
+  port: 443
+  server: 104.17.147.208
+  servername: b.rack.sxsc.dpdns.org
+  tls: true
+  type: vless
+  uuid: 258ca28a-d982-4a40-b620-7c1c81108060
+  ws-opts:
+    headers:
+      Host: b.rack.sxsc.dpdns.org
+    path: '%2F%3Fed%3D2048'
+- client-fingerprint: unsafe
+  name: '24|CA加拿大(v2clash.blog 2026-11.26更... #2'
+  network: ws
+  port: 443
+  server: 172.64.152.19
+  servername: jp3.yohototo.top
+  tls: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: '%2Ftyxyws'
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  name: '24|CA加拿大(v2clash.blog 2026-11.26更... #3'
+  network: ws
+  port: 443
+  server: 172.67.67.89
+  servername: 1.proxy2.us.ci.
+  tls: true
+  type: vless
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  ws-opts:
+    headers:
+      Host: 1.proxy2.us.ci.
+    path: '%2F%3Fed%3D2560'
 - client-fingerprint: chrome
   name: 24|🇨🇦加拿大 zhuhai.uk 50.71MB/s
   network: ws
@@ -812,163 +1113,6 @@ proxies:
     headers:
       Host: free-7f1.pages.dev
     path: '%2F'
-- flow: xtls-rprx-vision
-  name: 24|v2go | 🇨🇦 CA | VLESS | 88
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: f98843107912e782
-  server: 209.200.246.148
-  servername: www.cloudflare.com
-  tls: false
-  type: vless
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-- client-fingerprint: chrome
-  name: 24|v2go | 🇨🇦 CA | VLESS | 93
-  network: tcp
-  port: 443
-  server: kuruish.org
-  servername: kuruish.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 24|🇳🇱231866 | ⚡️Telegram = t.me/S...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
-    short-id: 15affa0af66dfc79
-  server: 130.12.242.106
-  servername: deepl.com
-  tls: false
-  type: vless
-  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
-  ws-opts:
-    headers:
-      Host: '%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 24|v2go | 🇨🇦 CA | VLESS | 510
-  port: 8443
-  reality-opts:
-    public-key: FZvOenkKu_0DspnZA7Nc7xgWhR0_Z0MvqhntPqPchV4
-    short-id: 40a4615253b8f75d
-  server: 184.107.179.150
-  servername: www.kpn.com
-  tls: false
-  type: vless
-  uuid: d3895603-3164-4003-b85c-70f171ab30b5
-- name: 24|🇸🇬231863 | ⚡️Telegram = t.me/S...
-  network: tcp
-  port: 21004
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 4e0418d648f86141
-  server: 103.106.229.177
-  servername: www.cloudflare.com
-  tls: false
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 24|v2go | 🇨🇦 CA | VLESS | 583
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24
-    short-id: d432fe14bbdc17f6
-  server: 51.161.204.242
-  servername: www.cloudflare.com
-  tls: false
-  type: vless
-  uuid: 3c778768-d511-4221-8be3-3eba45640e9e
-- client-fingerprint: unsafe
-  name: '24|CA加拿大(v2clash.blog 2026-11.23更... #1'
-  network: ws
-  port: 443
-  server: 172.64.149.88
-  servername: top-e4s.pages.dev
-  tls: true
-  type: vless
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-  ws-opts:
-    headers:
-      Host: top-e4s.pages.dev
-    path: '%2F'
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '24|CA加拿大(v2clash.blog 2026-11.23更... #2'
-  network: ws
-  port: 443
-  server: 104.17.147.208
-  servername: b.rack.sxsc.dpdns.org
-  tls: true
-  type: vless
-  uuid: 258ca28a-d982-4a40-b620-7c1c81108060
-  ws-opts:
-    headers:
-      Host: b.rack.sxsc.dpdns.org
-    path: '%2F%3Fed%3D2048'
-- client-fingerprint: unsafe
-  name: '24|CA加拿大(v2clash.blog 2026-11.23更... #3'
-  network: ws
-  port: 443
-  server: 172.64.152.19
-  servername: jp3.yohototo.top
-  tls: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: '%2Ftyxyws'
-- alpn:
-  - http/1.1
-  client-fingerprint: unsafe
-  name: 24|F&F 🌐 Anycast-IP | 🇦🇷 🇬🇧 🇯🇵 🇵🇱...
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  servername: freeceshi6.frii.site
-  tls: true
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  ws-opts:
-    headers:
-      Host: freeceshi6.frii.site
-    path: '%2Fproxyip%3DProxyIP.JP.CMLiussss.net'
-- flow: xtls-rprx-vision
-  name: 24|🇨🇦 🔌🔐 Канада | [🏳️LTE]
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8J-SvgA_FEZG-T-dX5sV2zqnQm4-J6aT1LK6Kk-7pho
-    short-id: b3da8e3ebc600de3
-  server: canadizian.harcho.shop
-  servername: canadizian.harcho.shop
-  tls: false
-  type: vless
-  uuid: c0742f77-5495-43bf-b007-88d368774d7c
-- alpn:
-  - http/1.1
-  client-fingerprint: unsafe
-  name: 24|F&F CA 🇨🇦 | @Raydikalx | 7481C...
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  servername: freeceshi6.frii.site
-  tls: true
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  ws-opts:
-    headers:
-      Host: freeceshi6.frii.site
-    path: '%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET'
 - name: 26|🟢🇨🇦[🎬🤖📺🔍]_github.com/Ruk1ng001...
   password: C79F45C4-3A2A-2FC5-5DC7-B9DD307945F7
   port: 20051

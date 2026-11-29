@@ -551,16 +551,6 @@ proxies:
     headers:
       Host: d16henb377mok4.cloudfront.net
     path: /stream
-- name: 14|SG(mibei77.com 米贝节点分享)
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  port: 20103
-  server: sclass-01.catcat321.com
-  servername: hk.catxstar.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  tls: true
-  type: trojan
-  udp: true
 - client-fingerprint: chrome
   name: 19|新加坡 001
   network: ws
@@ -661,69 +651,6 @@ proxies:
     headers:
       Host: m.zoom.us
     path: /Dialog Zoom
-- alterId: 1
-  cipher: auto
-  name: 19|新加坡 015
-  network: ws
-  port: 21888
-  server: 104.248.148.147
-  skip-cert-verify: true
-  type: vmess
-  uuid: ae7486f9-d7b7-4f26-97a0-dc5b093dfa89
-  ws-opts:
-    headers:
-      Host: 104.248.148.147
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 19|新加坡 016
-  network: ws
-  port: 80
-  server: 139.99.61.154
-  skip-cert-verify: true
-  type: vmess
-  uuid: 932a1f0d-f5ce-418d-8560-c88f53c534b9
-  ws-opts:
-    headers:
-      Host: 139.99.61.154
-    path: /vmess
-- alterId: 4
-  cipher: auto
-  name: 19|新加坡 017
-  network: ws
-  port: 443
-  server: 103.253.26.134
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-  ws-opts:
-    headers:
-      Host: eeh7iewe.com
-    path: /ws
-- alterId: 4
-  cipher: auto
-  name: 19|新加坡 018
-  network: ws
-  port: 443
-  server: 103.253.26.20
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-  ws-opts:
-    headers:
-      Host: zecjk.com
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: 19|新加坡 022
-  network: tcp
-  port: 47630
-  server: 43.228.126.187
-  skip-cert-verify: true
-  type: vmess
-  uuid: 9e5c6ebf-35f9-49a3-9f12-cba2b7cdbccb
 - cipher: aes-256-gcm
   name: 20|🇸🇬[www.v2nodes.com] ss-SG-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -736,27 +663,29 @@ proxies:
   port: 19999
   server: 149.88.107.47
   type: ss
-- alterId: 0
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
-  name: 20|🇸🇬SG_1|4.5MB/s
+  name: '20|🇸🇬 新加坡 | SGP #2'
   network: ws
-  port: 16618
-  server: fctwi.xiaoyan.io
-  skip-cert-verify: false
-  tls: false
+  port: 443
+  server: sg-vm.5577472.xyz
+  servername: sg-vm.5577472.xyz
+  skip-cert-verify: true
+  tls: true
   type: vmess
   udp: true
-  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
   ws-opts:
     headers:
-      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
-    path: /
-  xudp: true
+      Host: sg-vm.5577472.xyz
+    path: /vmess-argo
 - cipher: chacha20-ietf-poly1305
-  name: '20|🇸🇬 新加坡 | SGP #2'
+  name: '20|🇸🇬 新加坡 | SGP #3'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 8443
-  server: 13.212.90.94
+  server: 47.129.98.16
   type: ss
   udp: true
 - name: 23|新加坡[02]
@@ -929,10 +858,3 @@ proxies:
       Host: aflzzul.meiquankongjian.com
     path: /564dfa20/
   xudp: true
-- cipher: chacha20-ietf-poly1305
-  name: '27|🇸🇬 新加坡 | SGP 3 #1'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 47.131.229.91
-  type: ss
-  udp: true

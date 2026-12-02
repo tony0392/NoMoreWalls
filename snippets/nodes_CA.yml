@@ -253,9 +253,32 @@ proxies:
   tls: false
   type: vmess
   uuid: 959a8caf-4cea-43d0-a548-3628e7ddfafc
-- alterId: 64
+- alterId: 0
   cipher: auto
   name: 19|加拿大 008
+  network: ws
+  port: 28167
+  server: 142.171.48.179
+  skip-cert-verify: true
+  type: vmess
+  uuid: c495c82b-dca0-42df-a91b-a53db34185b8
+  ws-opts:
+    headers:
+      Host: gw.alicdn.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 19|加拿大 009
+  network: tcp
+  port: 1270
+  server: 38.64.138.187
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 64
+  cipher: auto
+  name: 19|加拿大 013
   network: ws
   port: 443
   server: 142.171.79.10
@@ -269,7 +292,7 @@ proxies:
     path: /path/1704276466760
 - alterId: 64
   cipher: auto
-  name: 19|加拿大 009
+  name: 19|加拿大 014
   network: ws
   port: 443
   server: 142.171.215.99
@@ -283,7 +306,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 64
   cipher: auto
-  name: 19|加拿大 010
+  name: 19|加拿大 015
   network: ws
   port: 443
   server: 142.171.61.106
@@ -297,7 +320,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 64
   cipher: auto
-  name: 19|加拿大 011
+  name: 19|加拿大 016
   network: ws
   port: 443
   server: 142.171.238.19
@@ -311,7 +334,7 @@ proxies:
     path: /path/1703493333049
 - alterId: 64
   cipher: auto
-  name: 19|加拿大 012
+  name: 19|加拿大 017
   network: ws
   port: 443
   server: 142.171.237.242
@@ -325,7 +348,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 64
   cipher: auto
-  name: 19|加拿大 013
+  name: 19|加拿大 018
   network: ws
   port: 443
   server: 142.171.141.211
@@ -339,7 +362,7 @@ proxies:
     path: /path/1703924658447
 - alterId: 64
   cipher: auto
-  name: 19|加拿大 014
+  name: 19|加拿大 019
   network: ws
   port: 443
   server: 142.171.215.52
@@ -353,7 +376,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 64
   cipher: auto
-  name: 19|加拿大 015
+  name: 19|加拿大 020
   network: ws
   port: 443
   server: 142.171.187.178
@@ -367,7 +390,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 64
   cipher: auto
-  name: 19|加拿大 016
+  name: 19|加拿大 021
   network: ws
   port: 443
   server: 142.171.149.75
@@ -381,7 +404,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 0
   cipher: auto
-  name: 19|加拿大 019
+  name: 19|加拿大 024
   network: ws
   port: 443
   server: hohm.microsoft.com
@@ -395,7 +418,7 @@ proxies:
     path: /9JZFDTKE
 - alterId: 0
   cipher: auto
-  name: 19|加拿大 020
+  name: 19|加拿大 025
   network: ws
   port: 80
   server: 165.154.246.71
@@ -408,7 +431,7 @@ proxies:
     path: ?ed=2048
 - alterId: 0
   cipher: auto
-  name: 19|加拿大 021
+  name: 19|加拿大 026
   network: ws
   port: 443
   server: tw-1.qwqjsq.top
@@ -421,7 +444,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 19|加拿大 022
+  name: 19|加拿大 027
   network: ws
   port: 80
   server: 165.154.246.107
@@ -434,17 +457,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 19|加拿大 023
-  network: tcp
-  port: 1270
-  server: 38.64.138.187
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 19|加拿大 026
+  name: 19|加拿大 028
   network: tcp
   port: 22324
   server: 198.57.27.212
@@ -453,12 +466,6 @@ proxies:
   uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - cipher: aes-256-gcm
   name: 20|🇨🇦[www.v2nodes.com] ss-CA-1559...
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.141.125
-  type: ss
-- cipher: aes-256-gcm
-  name: '20|🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
   password: cdBIDV42DCwnfIN
   port: 8118
   server: 51.79.85.185
@@ -482,6 +489,12 @@ proxies:
   server: 51.222.155.113
   type: ss
 - cipher: aes-256-gcm
+  name: '20|🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
+  password: g5MeD6Ft3CWlJId
+  port: 5003
+  server: 51.222.155.32
+  type: ss
+- cipher: aes-256-gcm
   name: 20|🇨🇦[www.v2nodes.com] ss-CA-1545...
   password: kDWvXYZoTBcGkC4
   port: 8882
@@ -493,23 +506,6 @@ proxies:
   port: 445
   server: 51.222.12.127
   type: ss
-- name: 20|🇨🇦[www.v2nodes.com] trojan-CA-...
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.152
-  type: trojan
-- name: '20|🇨🇦[www.v2nodes.com] trojan-CA-... #1'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.74
-  type: trojan
-- name: '20|🇨🇦[www.v2nodes.com] trojan-CA-... #2'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.79
-  skip-cert-verify: false
-  sni: blog.connectingpeoplewithgreatjobs.com
-  type: trojan
 - name: 26|🟢🇨🇦[🎬🤖📺🔍]_github.com/Ruk1ng001...
   password: C79F45C4-3A2A-2FC5-5DC7-B9DD307945F7
   port: 20051

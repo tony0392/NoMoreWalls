@@ -588,11 +588,6 @@ proxies:
     headers:
       Host: U2FRxj0G13vDI0Wo.v.3dns.vip
     path: /ws-vmess
-- name: 8|🇭🇰HK_53
-  password: BxceQaOe
-  port: 443
-  server: 58.152.53.45
-  type: trojan
 - name: 13|🇭🇰HK香港丨yoyapai.com (8)
   password: d9064589-74af-432a-9390-5d8a9da281bf
   port: 20103
@@ -615,7 +610,23 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: '20|🇭🇰 香港 | HKG #3'
+  name: 20|🇭🇰HK_2|4.4MB/s
+  network: ws
+  port: 16622
+  server: m.cnmjin.net
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  ws-opts:
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    path: /
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '20|🇭🇰 香港 | HKG #1'
   network: ws
   port: 44867
   server: 47.244.120.197
@@ -914,16 +925,3 @@ proxies:
     headers:
       Host: broadcastlv.chat.bilibili.com
     path: /
-- alterId: 0
-  cipher: auto
-  name: '27|🇭🇰 香港 | HKG #1'
-  network: ws
-  port: 36703
-  server: 47.244.120.197
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  ws-opts:
-    path: /arki

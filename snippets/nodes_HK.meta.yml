@@ -768,13 +768,8 @@ proxies:
     headers:
       Host: U2FRxj0G13vDI0Wo.v.3dns.vip
     path: /ws-vmess
-- name: 8|🇭🇰HK_53
-  password: BxceQaOe
-  port: 443
-  server: 58.152.53.45
-  type: trojan
 - client-fingerprint: chrome
-  name: 13,20,25|🇭🇰 香港2|@ripaojiedian
+  name: 13,20,25,27|🇭🇰 香港 | HKG 5
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -914,26 +909,44 @@ proxies:
   tls: true
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: '20,25|🇭🇰 香港|@ripaojiedian #1'
+- alterId: 0
+  cipher: auto
+  name: 20|🇭🇰HK_2|4.4MB/s
   network: ws
-  port: 1891
-  server: 216.236.51.44
-  servername: senflarelink-node-71i.pages.dev
-  skip-cert-verify: true
-  tfo: false
+  port: 16622
+  server: m.cnmjin.net
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  ws-opts:
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: '20|🇭🇰 香港 | HKG #2'
+  network: xhttp
+  port: 8443
+  server: 162.159.141.236
+  servername: hktk.210z.dev
   tls: true
   type: vless
   udp: true
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
-  ws-opts:
-    headers:
-      Host: senflarelink-node-71i.pages.dev
-    path: /
-    v2ray-http-upgrade: false
+  uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
+  xhttp-opts:
+    host: hktk.210z.dev
+    mode: auto
+    path: /tiktok
+  xudp: true
 - alterId: 0
   cipher: auto
-  name: '20|🇭🇰 香港 | HKG #3'
+  name: '20|🇭🇰 香港 | HKG #1'
   network: ws
   port: 44867
   server: 47.244.120.197
@@ -946,34 +959,6 @@ proxies:
     headers:
       Host: 47.244.120.197
     path: /arki
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '20,24|Channel id: @ShadowProxy66-422...'
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  server: 8.210.92.38
-  servername: www.ebay.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '20,24|Channel id: @ShadowProxy66-373...'
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  server: 8.217.1.203
-  servername: www.apple.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
 - name: 23|香港[01]
   password: 4568465a-a435-4569-b3ab-7f606018474f
   port: 158
@@ -986,6 +971,38 @@ proxies:
   server: 107.149.254.26
   skip-cert-verify: true
   type: trojan
+- name: 24|🇭🇰234951 | ⚡️Telegram = t.me/S...
+  password: alvin9999.com
+  port: 34567
+  server: quick.634570.xyz
+  skip-cert-verify: false
+  sni: quick.634570.xyz
+  tls: false
+  type: hysteria2
+- name: 24|🇭🇰 Гонконг 👻
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  password: ebte6ax2puts8omewoyvdfnslhfklffq
+  port: 5010
+  server: 152.32.254.68
+  skip-cert-verify: false
+  sni: nas.aizhzo.com
+  tls: false
+  type: hysteria2
+- name: 24|Rose | 🇭🇰 HK | HYSTERIA2 | 230...
+  password: 61c4be90-6235-11ec-a8bf-f23c91cfbbc9
+  port: 443
+  server: d158cca3-tmm5c0-tr9h64-1f1f1.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: 24|🇭🇰234893 | ⚡️Telegram = t.me/S...
+  password: alvin9999.com
+  port: 34567
+  server: 42.200.231.107
+  skip-cert-verify: false
+  sni: quick.634570.xyz
+  tls: false
+  type: hysteria2
 - name: 24|🇭🇰233101 | ⚡️Telegram = t.me/S...
   obfs: salamander
   obfs-password: fcfqz5o4znnjqtrp
@@ -996,91 +1013,65 @@ proxies:
   sni: hkzfsg2.mateflora.com
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 24|HK-Tseung Kwan O-h-31931733-ls...
-  network: tcp
-  port: 60810
-  reality-opts:
-    public-key: kZNyTuZ7eGidXYNhdgUiijYlCrai6LkhZl8acByg9Ho
-    short-id: dc1a75da
-  server: waf-node-01.unpkg-mirror.site
-  servername: images.apple.com
-  tls: false
-  type: vless
-  uuid: d97c80a6-4195-4511-9371-4dd1d5f984db
-- grpc-opts:
-    grpc-service-name: service-41f6a2a01377
-  name: 24|🇭🇰 Hong Kong @Leviko_v2ray
-  network: grpc
-  port: 2083
-  server: leviko-hk5267.shopingggg.ir
-  tls: false
-  type: vless
-  uuid: 490dc3b4-8d1d-49fd-840e-bd5277b41557
-- grpc-opts:
-    grpc-service-name: service-41f6a2a01377
-  name: '24|🇭🇰 Hong Kong @Leviko_v2ray #1'
-  network: grpc
-  port: 2083
-  server: leviko-hk1087.shopingggg.ir
-  tls: false
-  type: vless
-  uuid: 490dc3b4-8d1d-49fd-840e-bd5277b41557
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '24|🇭🇰 Hong Kong @Leviko_v2ray #2'
-  network: tcp
-  port: 31001
-  reality-opts:
-    public-key: lzpIiMqHXas_qayw-HvrySb78FNkVroBOqniwqPXPzY
-    short-id: 39793bc4708abbbb
-  server: leviko-hk5202.shopingggg.ir
-  servername: mensura.cdn-apple.com
-  tls: false
-  type: vless
-  uuid: 12a4f736-2238-49ee-831f-5516f15cc951
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-170...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI
-    short-id: 2fa9b0474b689aff
-  server: 204.115.18.143
-  servername: hk01.static-s3.org
-  tls: false
-  type: vless
-  uuid: e55bffe8-4ffb-43e5-8e65-807c6010dc70
-- client-fingerprint: chrome
-  name: '24|Channel id: @ShadowProxy66-222...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
-    short-id: d9f3337cac6cfb
-  server: 210.0.244.192
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: bce79198-02ad-498a-82a1-cbf913a70bf3
-- client-fingerprint: chrome
-  name: '24|Channel id: @ShadowProxy66-224...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
-    short-id: d9f3337cac6cfb
-  server: 210.0.244.192
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: ee221c1d-fd62-4b91-992e-3ea851436eb7
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-268...'
+  name: '24|Channel id: @ShadowProxy66-165... #3'
   network: tcp
+  port: 443
+  reality-opts:
+    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+    short-id: 165001f96060b6bd
+  server: 168.113.141.103
+  servername: charts.larchstatic.com
+  tls: false
+  type: vless
+  uuid: d6f86ea2-e932-1b5b-aa54-e5203d42c173
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 24,25|🇭🇰 香港3|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: JZmMksHj7k4gItNqXK-VD7-AJFk7t_JbJiBfOC5ZiTg
+    short-id: ffd2b2c83602c884
+  server: 107.149.82.48
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9bed887b-155e-4730-b9a3-9cc7528a3c86
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-331...'
+  network: tcp
+  port: 11102
+  reality-opts:
+    public-key: oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0
+    short-id: ed571d022f7bc3bf
+  server: 116.213.43.43
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: 530d31fc-2690-49e4-bfc9-3f991e145008
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-332...'
+  network: tcp
+  port: 11103
+  reality-opts:
+    public-key: 5NNdXPMTBLP-xeDKFwcG-j6u-c4DhXIfnlHMqMJZ4n4
+    short-id: 9564e1a7a1cf8b3a
+  server: 116.213.43.43
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: bb836d81-d0c5-4f01-a584-806cdf65e36a
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-336...'
+  network: raw
   port: 54075
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
@@ -1092,7 +1083,7 @@ proxies:
   uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-305...'
+  name: '24|Channel id: @ShadowProxy66-384...'
   network: tcp
   port: 20086
   reality-opts:
@@ -1102,101 +1093,180 @@ proxies:
   tls: false
   type: vless
   uuid: 11a2709f-a1aa-4b97-9212-4d5cb0c83e53
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-363...'
+- client-fingerprint: firefox
+  name: '24|Channel id: @ShadowProxy66-407...'
   network: tcp
-  port: 11103
+  port: 443
   reality-opts:
-    public-key: 5NNdXPMTBLP-xeDKFwcG-j6u-c4DhXIfnlHMqMJZ4n4
-    short-id: 9564e1a7a1cf8b3a
-  server: 116.213.43.43
-  servername: www.apple.com
+    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+  server: 112.119.146.104
+  servername: download.windowsupdate.com
   tls: false
   type: vless
-  uuid: bb836d81-d0c5-4f01-a584-806cdf65e36a
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
+  uuid: 6d56436c-150d-11f0-b0c8-f23c913c8d2b
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-366...'
+  name: '24|Channel id: @ShadowProxy66-412...'
   network: tcp
-  port: 11106
+  port: 443
   reality-opts:
-    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
-    short-id: da12e31124830d42
-  server: 116.213.43.43
-  servername: www.apple.com
+    public-key: l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI
+    short-id: 2fa9b0474b689aff
+  server: 204.115.18.143
+  servername: hk01.static-s3.org
   tls: false
   type: vless
-  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-367...'
-  port: 35193
-  reality-opts:
-    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-    short-id: e8daed2d
-  server: hk3n.wxgqlfx.vip
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-371...'
+  uuid: 69795cb7-77be-4b9a-8e1f-66a4d75b3e0b
+- client-fingerprint: firefox
+  name: '24|Channel id: @ShadowProxy66-417...'
   network: tcp
-  port: 2091
+  port: 443
   reality-opts:
-    public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
-    short-id: 08a4b1f473932632
-  server: 185.71.216.95
-  servername: www.apple.com
+    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+  server: a736eb68-tmb1c0-tpkh0c-1r7od.hk2.hyhuawei.com
+  servername: download.windowsupdate.com
   tls: false
   type: vless
-  uuid: c4d6567e-c46e-410f-95ab-ac3a61e030f3
-- client-fingerprint: ios
+  uuid: 6d56436c-150d-11f0-b0c8-f23c913c8d2b
+  ws-opts:
+    headers:
+      Host: download.windowsupdate.com
+    path: '%2F'
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-468...'
+  name: '24|Channel id: @ShadowProxy66-420...'
   network: tcp
-  port: 54075
+  port: 443
   reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: false
+    public-key: l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI
+    short-id: 2fa9b0474b689aff
+  server: 204.115.18.143
+  servername: hk01.static-s3.org
   tls: false
   type: vless
-  uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
-- client-fingerprint: chrome
+  uuid: e55bffe8-4ffb-43e5-8e65-807c6010dc70
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-481...'
+  name: '24|Channel id: @ShadowProxy66-169... #8'
   network: tcp
-  port: 2091
+  port: 20087
   reality-opts:
-    public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
-    short-id: 08a4b1f473932632
-  server: 185.71.216.177
-  servername: www.apple.com
+    public-key: lXnyL6nDhuuADH9PltHYIFDjlQrJFP67EsbLYfcJywM
+  server: 38.207.177.206
+  servername: www.paypal.com
   tls: false
   type: vless
-  uuid: c4d6567e-c46e-410f-95ab-ac3a61e030f3
-- client-fingerprint: chrome
+  uuid: 628cd8f8-ee09-4e79-8f3b-d7e8787a1d88
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-168... #9'
+  network: tcp
+  port: 20087
+  reality-opts:
+    public-key: 6LTR8g6loBKuQU4_ClXBcNJ0RGYAv7DLoXlCRiYLjwA
+  server: 85.189.89.161
+  servername: www.ebay.com
+  tls: false
+  type: vless
+  uuid: 2e4adfb0-96ff-4dcc-8a7d-a9833472dcb1
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-171... #5'
+  network: tcp
+  port: 20087
+  reality-opts:
+    public-key: 3ZUIYcvud5o3yOyR8C0tTHgw4oZeiLIHeQj1RZ_CoEA
+  server: 85.189.89.191
+  servername: www.paypal.com
+  tls: false
+  type: vless
+  uuid: fa2db24a-e5cc-45e4-a035-6558b333a4f8
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-485...'
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+    short-id: 165001f96060b6bd
+  server: 191.217.243.77
+  servername: charts.larchstatic.com
+  tls: false
+  type: vless
+  uuid: d6f86ea2-e932-1b5b-aa54-e5203d42c173
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: '24|Channel id: @ShadowProxy66-486...'
   network: tcp
-  port: 11102
+  port: 20087
   reality-opts:
-    public-key: oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0
-    short-id: ed571d022f7bc3bf
-  server: 116.213.43.43
-  servername: www.apple.com
+    public-key: HsjWALtbHmbLiZo-u8gXc1ESXfBy-qBt8GYgaXPNWHc
+  server: 85.189.89.168
+  servername: www.paypal.com
   tls: false
   type: vless
-  uuid: 530d31fc-2690-49e4-bfc9-3f991e145008
-- name: '24|Channel id: @ShadowProxy66-892...'
+  uuid: 0c38a108-ce01-478a-bb0d-7e8d7956a3a2
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-170... #8'
+  network: tcp
+  port: 20087
+  reality-opts:
+    public-key: T_X2XQ4_LG38ueptBYxfFTKBen10UYm2ntePnuZ8F2o
+  server: 45.136.14.83
+  servername: www.ebay.com
+  tls: false
+  type: vless
+  uuid: e1ab22b4-3f79-4dd3-99d9-75da82ca2544
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-170... #2'
+  network: tcp
+  port: 20087
+  reality-opts:
+    public-key: S9NY4MTQ4_TcYT3RvdUERbDW6Dfn74ba1qQ7rtyV-3E
+  server: 38.147.173.119
+  servername: www.ebay.com
+  tls: false
+  type: vless
+  uuid: 9eb3cf97-89f0-4817-a56a-1ea9e0d20f2c
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-171... #7'
+  network: tcp
+  port: 20087
+  reality-opts:
+    public-key: WSBXvKYNzPjC4qzW1ZA4fgAwkKHpdwg215YRhiWCZnQ
+  server: 45.136.14.186
+  servername: www.amazon.com
+  tls: false
+  type: vless
+  uuid: fcc6c010-c16f-43d4-a190-698584051101
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-168... #2'
+  network: tcp
+  port: 20087
+  reality-opts:
+    public-key: gH9zGoyk29-Evj9KNcD_YFZJSuVh7AC_gp0I44rmqEM
+  server: 45.152.64.77
+  servername: www.amazon.com
+  tls: false
+  type: vless
+  uuid: 01816c53-3f30-47d6-923a-1b76aaf8a133
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-497...'
+  network: tcp
+  port: 20087
+  reality-opts:
+    public-key: 1dUWjcbtjv24fyObEYLGJL8c17YYoC4MseN0xbGvLGU
+  server: 45.152.64.55
+  servername: aws.amazon.com
+  tls: false
+  type: vless
+  uuid: 0418c0bb-101b-4974-a62b-1b5dae7749ac
+- name: '24|Channel id: @ShadowProxy66-116... #7'
   network: tcp
   port: 443
   server: 91.199.84.134
@@ -1209,48 +1279,35 @@ proxies:
     headers:
       Host: kuruish.org
 - client-fingerprint: chrome
-  name: '24|Channel id: @ShadowProxy66-924...'
-  network: ws
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-40 ... #1'
+  network: tcp
   port: 443
-  server: 47.238.155.3
-  servername: edg-2oo.pages.dev
-  tls: true
+  reality-opts:
+    public-key: pGCqNljaUIUVC7xpHa9nFnu6vsQ0OX3QyfvYMhLZuWY
+    short-id: bee10b047804c637
+  server: 85.155.149.190
+  servername: hk1.japancase.site
+  tls: false
   type: vless
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  ws-opts:
-    headers:
-      Host: edg-2oo.pages.dev
-    path: '%2Favatar%2Fabout%2Fblogs%3Fed%3D2560'
+  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
 - client-fingerprint: chrome
-  name: '24|Channel id: @ShadowProxy66-979...'
+  name: 25|🇭🇰 香港|@ripaojiedian
   network: ws
   port: 8443
-  server: 185.206.171.66
-  servername: senflarelink-node-7uv.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-7uv.pages.dev
-    path: '%2F'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 25|🇭🇰 香港3|@ripaojiedian
-  network: tcp
-  port: 28418
-  reality-opts:
-    public-key: mfxE6lW_fuPZKWtrySdTx9HOh0vtX3-7aMiYDCh2YCA
-    short-id: ddd21e20
-  server: 38.207.172.59
-  servername: op.gg
+  server: 43.255.156.18
+  servername: senflarelink-node-8f0f7s.pages.dev
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: e6552569-97ce-430c-a324-53ad1c546e05
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-8f0f7s.pages.dev
+    path: /
+    v2ray-http-upgrade: false
 - client-fingerprint: chrome
   encryption: none
   name: 26|🇭🇰  | HKG
@@ -2554,16 +2611,31 @@ proxies:
   sni: 54e8635c-t9lmo0-tcm6ys-deip.hkt.east.wctype.com
   type: anytls
   udp: true
-- alterId: 0
-  cipher: auto
-  name: '27|🇭🇰 香港 | HKG #1'
-  network: ws
-  port: 36703
-  server: 47.244.120.197
-  skip-cert-verify: true
-  tls: false
-  type: vmess
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 27|🇭🇰 香港 | HKG
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  server: 8.217.1.203
+  servername: www.apple.com
+  tls: true
+  type: vless
   udp: true
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  ws-opts:
-    path: /arki
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 27|🇭🇰 香港 | HKG 3
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  server: 8.210.92.38
+  servername: www.ebay.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf

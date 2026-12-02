@@ -56,7 +56,7 @@ proxies:
   type: vless
   udp: true
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
-- name: '19,20|🇫🇷[www.v2nodes.com] vless-FR-1... #3'
+- name: '19,20|🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   network: ws
   port: 14430
   server: 138.124.70.41
@@ -71,7 +71,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: 19,20|🇸🇪[www.v2nodes.com] vless-SE-1...
+  name: '19,20,24|Channel id: @ShadowProxy66-126... #1'
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -124,20 +124,20 @@ proxies:
   cipher: auto
   name: 19|瑞士 006
   network: tcp
-  port: 42831
-  server: 179.43.140.24
-  skip-cert-verify: true
-  type: vmess
-  uuid: a925a98c-ad7a-40c6-9fdf-130a1de69416
-- alterId: 0
-  cipher: auto
-  name: 19|瑞士 007
-  network: tcp
   port: 38998
   server: 178.83.45.29
   skip-cert-verify: true
   type: vmess
   uuid: 48422300-458f-4dbb-b0f5-96f45450ab9f
+- alterId: 0
+  cipher: auto
+  name: 19|瑞士 007
+  network: tcp
+  port: 42831
+  server: 179.43.140.24
+  skip-cert-verify: true
+  type: vmess
+  uuid: a925a98c-ad7a-40c6-9fdf-130a1de69416
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 19|瑞士 008
@@ -174,12 +174,6 @@ proxies:
   udp: true
   uuid: b6606cb0-e15d-4813-94af-985028c4b9f3
 - cipher: aes-256-gcm
-  name: 20|🇨🇭[www.v2nodes.com] ss-CH-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.127
-  type: ss
-- cipher: aes-256-gcm
   name: 20|🇨🇭[www.v2nodes.com] ss-CH-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -191,96 +185,9 @@ proxies:
   port: 19999
   server: 79.127.184.104
   type: ss
-- name: 20|🇨🇭[www.v2nodes.com] trojan-CH-...
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.158
-  type: trojan
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 20|🇨🇭 瑞士 | CHE
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
-    short-id: 6ba85179
-  server: 45.143.200.238
-  servername: izhevsk.autorazbor.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9210aa8d-dd42-41c3-b7ca-e03828bd1760
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '20,24|Channel id: @ShadowProxy66-171...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
-    short-id: 6ba85179
-  server: izhevsk.autorazbor.org
-  servername: izhevsk.autorazbor.org
-  tls: false
-  type: vless
-  udp: true
-  uuid: 9210aa8d-dd42-41c3-b7ca-e03828bd1760
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-104... #7'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ycJ_8WiiqmX5ETb6hYcqV1P329m9Qc5Dfu6gPp6RFmE
-    short-id: 6d7b09cc29a42605
-  server: 188.124.47.142
-  servername: nevelo746.lkfnvflknsdn.com
-  tls: false
-  type: vless
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-176...'
-  port: 443
-  reality-opts:
-    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
-    short-id: 6ba85179
-  server: 87.120.222.237
-  servername: izhevsk.autorazbor.org
-  tls: false
-  type: vless
-  uuid: 9210aa8d-dd42-41c3-b7ca-e03828bd1760
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-203...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY
-    short-id: 91af08b1ce1f
-  server: 50.117.15.225
-  servername: www.foxsports.com
-  tls: false
-  type: vless
-  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-204...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY
-    short-id: 91af08b1ce1f
-  server: lists.soloramtin.cyou
-  servername: www.foxsports.com
-  tls: false
-  type: vless
-  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
-  ws-opts:
-    headers:
-      Host: v2rayNplus--v2rayNplus--v2rayNplus--
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-131... #8'
+  name: '24|Channel id: @ShadowProxy66-103... #15'
   network: tcp
   port: 443
   reality-opts:
@@ -297,7 +204,36 @@ proxies:
     path: '%2F'
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-132... #11'
+  name: '24|Channel id: @ShadowProxy66-117...'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY
+    short-id: 91af08b1ce1f
+  server: 50.117.15.225
+  servername: www.foxsports.com
+  tls: false
+  type: vless
+  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-118...'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY
+    short-id: 91af08b1ce1f
+  server: lists.soloramtin.cyou
+  servername: www.foxsports.com
+  tls: false
+  type: vless
+  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
+  ws-opts:
+    headers:
+      Host: v2rayNplus--v2rayNplus--v2rayNplus--
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-166... #10'
   network: tcp
   port: 443
   reality-opts:
@@ -308,8 +244,110 @@ proxies:
   tls: false
   type: vless
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- client-fingerprint: chrome
-  name: '24|Channel id: @ShadowProxy66-369...'
+- client-fingerprint: firefox
+  name: '24|Channel id: @ShadowProxy66-278...'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DEYF8K7xYygXqkfF8ujs7Zt5TZTYPMJYivwMXd8KtQ8
+    short-id: 7fa95cc373bf4f55
+  server: 153.56.229.45
+  servername: 2e84a5t.ch1.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 0147d4ec-1a04-49f5-b4d2-b8ef2f58eb6e
+- client-fingerprint: firefox
+  name: '24|Channel id: @ShadowProxy66-295...'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DEYF8K7xYygXqkfF8ujs7Zt5TZTYPMJYivwMXd8KtQ8
+    short-id: 7fa95cc373bf4f55
+  server: 2e84a5t.ch1.h1clayd.click
+  servername: 2e84a5t.ch1.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 0147d4ec-1a04-49f5-b4d2-b8ef2f58eb6e
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-297...'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
+    short-id: 72e12fcf01e0bd79
+  server: 83.171.241.148
+  servername: da5d47t.ch5.h1clayd.click
+  tls: false
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-301...'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
+    short-id: 72e12fcf01e0bd79
+  server: da5d47t.ch5.h1clayd.click
+  servername: da5d47t.ch5.h1clayd.click
+  tls: false
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-345...'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 134.195.199.16
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-348...'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 23.166.88.229
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-349...'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 186.190.215.12
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-353...'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 186.190.215.47
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: firefox
+  name: '24|Channel id: @ShadowProxy66-357...'
   network: tcp
   port: 2053
   reality-opts:
@@ -322,7 +360,33 @@ proxies:
   uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-668... #1'
+  name: '24|Channel id: @ShadowProxy66-441...'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
+    short-id: 72e12fcf01e0bd79
+  server: 94.26.35.79
+  servername: da5d47t.ch5.h1clayd.click
+  tls: false
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-62 ... #1'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: dyFChktSfbZT29JZ3hetyOa4k53U6g6opd9suKsG4hw
+    short-id: 740732f996dc1213
+  server: 193.151.108.255
+  servername: schweic.worldfly.io
+  tls: false
+  type: vless
+  uuid: 02e7f01e-c9cf-4f96-816d-3b7cb97b289b
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '24|Channel id: @ShadowProxy66-103... #12'
   network: raw
   port: 443
   reality-opts:
@@ -333,20 +397,41 @@ proxies:
   tls: false
   type: vless
   uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: edge
-  name: '24|Channel id: @ShadowProxy66-960...'
-  network: xhttp
+- client-fingerprint: firefox
+  name: '24|Channel id: @ShadowProxy66-123... #14'
+  network: tcp
   port: 443
-  server: ycnl2-n29.subs-sosavpn.ru
-  servername: ycnl2-n29.subs-sosavpn.ru
-  skip-cert-verify: false
-  tls: true
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+  server: 153.56.229.45
+  servername: db66aft.ch1.h1clayd.click
+  tls: false
   type: vless
-  uuid: 0837c236-226b-4b69-94cf-999192001c02
-  ws-opts:
-    headers:
-      Host: ycnl2-n29.subs-sosavpn.ru
-    path: '%2Fapi%2Fv4%2Fmedia%2Fsession%2Fpoll.ts'
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- client-fingerprint: firefox
+  name: '24|Channel id: @ShadowProxy66-129... #16'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+  server: db66aft.ch1.h1clayd.click
+  servername: db66aft.ch1.h1clayd.click
+  tls: false
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: e5095a920705
+  name: '24|Channel id: @ShadowProxy66-157... #7'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk
+    short-id: 382b3627f689eb99
+  server: 153.56.229.45
+  servername: fcbda2g.ch1.h1clayd.click
+  tls: false
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b

@@ -264,19 +264,6 @@ proxies:
   uuid: 238e492b-bc20-4380-92b6-135d39112ca4
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '12,24|Channel id: @ShadowProxy66-7 🇩...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
-    short-id: d05a120d3506d2cc
-  server: 178.248.236.229
-  servername: 144.hexdey.com
-  tls: false
-  type: vless
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: 13|🇺RU俄斯丨yoyapai.com
   port: 2027
   reality-opts:
@@ -435,7 +422,7 @@ proxies:
     headers:
       Host: 178.172.227.228
     path: /vless
-- name: '19,20|🇧🇾[www.v2nodes.com] vless-BY-1... #2'
+- name: 19,20|🏳[www.v2nodes.com] vless-
   network: ws
   port: 14430
   server: 95.128.71.79
@@ -446,10 +433,23 @@ proxies:
     headers:
       Host: 95.128.71.79
     path: /vless
+- client-fingerprint: chrome
+  name: 19,20|🇦🇹[www.v2nodes.com] vless-AT
+  network: ws
+  port: 443
+  server: 91.199.147.41
+  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  tls: true
+  type: vless
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  ws-opts:
+    headers:
+      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome
 - client-fingerprint: random
   grpc-opts:
     grpc-service-name: grpc-ru
-  name: '19,20|🇷🇺[www.v2nodes.com] vless-RU-1... #2'
+  name: '19,20|🇷🇺[www.v2nodes.com] vless-RU-1... #1'
   network: grpc
   port: 443
   server: xssite.webredirect.org
@@ -459,7 +459,7 @@ proxies:
   uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
 - alterId: 0
   cipher: auto
-  name: 19|俄罗斯 002
+  name: 19|俄罗斯 003
   network: ws
   port: 33026
   server: socks5tobefree.ydns.eu
@@ -504,7 +504,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 19|俄罗斯 005
+  name: 19|俄罗斯 006
   network: tcp
   port: 22324
   server: 5.188.190.252
@@ -523,7 +523,7 @@ proxies:
   udp: true
   uuid: eb77be10-9d9e-527b-a78d-8caaf58992d6
 - encryption: none
-  name: 19|俄罗斯 007
+  name: 19|俄罗斯 008
   network: ws
   packet-encoding: xudp
   port: 443
@@ -538,19 +538,38 @@ proxies:
     headers:
       Host: wstg.datasynctrue.online
     path: /api/connect
-- client-fingerprint: chrome
-  name: '19,24|未命名 #58'
-  network: vless
-  port: 443
-  server: 194.156.117.6
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-- name: 19|俄罗斯 009
+- alterId: 0
+  cipher: auto
+  name: 19|俄罗斯 010
+  network: ws
+  port: 80
+  server: 195.54.174.18
+  skip-cert-verify: true
+  type: vmess
+  uuid: 6d6f413f-3dc2-4d02-8d35-8b45e39feb72
+  ws-opts:
+    headers:
+      Host: 195.54.174.18
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 19|俄罗斯 011
+  network: http
+  port: 26743
+  server: 194.87.248.27
+  skip-cert-verify: true
+  type: vmess
+  uuid: 59952a8e-b712-4190-d85e-f9aadd65faa0
+- alterId: 64
+  cipher: auto
+  name: 19|俄罗斯 012
+  network: http
+  port: 37672
+  server: 176.119.159.245
+  skip-cert-verify: true
+  type: vmess
+  uuid: 86b4e35c-1061-47b3-8c6c-811d1853a477
+- name: 19|俄罗斯 013
   network: ws
   port: 443
   server: 81.200.158.26
@@ -565,9 +584,45 @@ proxies:
     headers:
       Host: foliose.merlano.monster
     path: /api/de2/streamfp=firefox
+- client-fingerprint: firefox
+  name: 19|俄罗斯 014
+  network: grpc
+  port: 443
+  server: 4ad17eg.es17.h1clayd.shop
+  servername: 4ad17eg.es17.h1clayd.shop
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7937f0f7-a291-4947-82fc-8b2a8e279667
+- client-fingerprint: firefox
+  name: 19|俄罗斯 015
+  network: grpc
+  port: 443
+  server: f5c43cg.nl2.h1clayd.click
+  servername: f5c43cg.nl2.h1clayd.click
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: ios
+  name: 19|俄罗斯 016
+  network: grpc
+  port: 443
+  server: 188.225.44.208
+  servername: origin.dgmasterai.org
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
 - alterId: 0
   cipher: auto
-  name: 19|俄罗斯 010
+  name: 19|俄罗斯 017
   network: tcp
   port: 22324
   server: 89.223.95.77
@@ -575,7 +630,7 @@ proxies:
   type: vmess
   uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - client-fingerprint: chrome
-  name: 19|俄罗斯 011
+  name: 19|俄罗斯 018
   network: tcp
   port: 443
   server: 212.41.28.104
@@ -587,7 +642,7 @@ proxies:
   udp: true
   uuid: 00000000-0000-0001-0000-000000000000
 - client-fingerprint: chrome
-  name: 19|俄罗斯 012
+  name: 19|俄罗斯 019
   network: ws
   port: 443
   server: 185.221.213.22
@@ -604,7 +659,7 @@ proxies:
     path: /assets/sync-6d2f4a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|俄罗斯 013
+  name: 19|俄罗斯 020
   network: tcp
   port: 8443
   server: 165.231.157.126
@@ -615,13 +670,11 @@ proxies:
   type: vless
   udp: true
   uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 19|俄罗斯 014
+- flow: xtls-rprx-vision
+  name: 19|俄罗斯 021
   network: tcp
   port: 443
   server: 171.22.183.167
-  servername: 171.22.183.167
   skip-cert-verify: false
   tfo: false
   tls: true
@@ -629,7 +682,7 @@ proxies:
   udp: true
   uuid: 04920673-035c-410d-94e4-5b1469d3fb6f
 - client-fingerprint: chrome
-  name: 19|俄罗斯 015
+  name: 19|俄罗斯 022
   network: tcp
   port: 443
   server: 188.68.216.33
@@ -656,7 +709,7 @@ proxies:
       Host: 178.172.227.124
     path: /vless
 - client-fingerprint: chrome
-  name: 19|俄罗斯 016
+  name: 19|俄罗斯 023
   network: xhttp
   port: 2053
   server: 78.159.246.85
@@ -668,7 +721,7 @@ proxies:
   udp: true
   uuid: 2c634977-584e-4e1f-b501-1b70c77a6743
 - flow: xtls-rprx-vision
-  name: 19|俄罗斯 017
+  name: 19|俄罗斯 024
   network: tcp
   port: 443
   server: 31.184.244.18
@@ -680,7 +733,7 @@ proxies:
   udp: true
   uuid: 368f828f-0f13-4d94-afed-41ced957b565
 - client-fingerprint: chrome
-  name: 19|俄罗斯 018
+  name: 19|俄罗斯 025
   network: ws
   port: 443
   server: 185.22.234.129
@@ -696,7 +749,7 @@ proxies:
       Host: smartcdn.top
     path: /useraction/collect/8a64b355ef0c/
 - client-fingerprint: chrome
-  name: 19|俄罗斯 019
+  name: 19|俄罗斯 026
   network: xhttp
   port: 8443
   server: 78.159.250.155
@@ -707,7 +760,7 @@ proxies:
   type: vless
   udp: true
   uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 19|俄罗斯 020
+- name: 19|俄罗斯 027
   network: xhttp
   port: 443
   server: 193.160.208.240
@@ -717,7 +770,7 @@ proxies:
   type: vless
   udp: true
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-- name: 19|俄罗斯 021
+- name: 19|俄罗斯 028
   network: tcp
   port: 13423
   server: 31.15.16.154
@@ -727,23 +780,8 @@ proxies:
   type: vless
   udp: true
   uuid: 4a6013ef-36ed-4db7-9fde-f9a4f3171acf
-- name: 19|俄罗斯 022
-  network: ws
-  port: 14430
-  server: 193.188.21.253
-  servername: 193.188.21.253
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
-  ws-opts:
-    headers:
-      Host: 193.188.21.253
-    path: /vless
 - flow: xtls-rprx-vision
-  name: 19|俄罗斯 023
+  name: 19|俄罗斯 029
   network: tcp
   port: 443
   server: 79.133.126.86
@@ -754,8 +792,21 @@ proxies:
   type: vless
   udp: true
   uuid: 5be9cd41-d66c-4ffa-903b-f99ac830f444
+- client-fingerprint: chrome
+  flow: ''
+  name: 19|俄罗斯 030
+  network: grpc
+  port: 443
+  server: 194.156.117.6
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
 - flow: xtls-rprx-vision
-  name: 19|俄罗斯 024
+  name: 19|俄罗斯 031
   network: tcp
   port: 8443
   server: 92.63.189.39
@@ -767,7 +818,7 @@ proxies:
   udp: true
   uuid: 7aa77858-f235-0003-9434-7ab060848b17
 - client-fingerprint: chrome
-  name: 19|俄罗斯 025
+  name: 19|俄罗斯 032
   network: xhttp
   port: 8443
   server: 95.129.234.113
@@ -778,7 +829,7 @@ proxies:
   type: vless
   udp: true
   uuid: 88281d02-b387-4fe3-918e-26ed331e6d08
-- name: 19|俄罗斯 026
+- name: 19|俄罗斯 033
   network: tcp
   port: 443
   server: 176.114.95.249
@@ -788,17 +839,7 @@ proxies:
   type: vless
   udp: true
   uuid: 9a591702-24c7-4abf-9f14-ac59438a64e6
-- name: 19|俄罗斯 027
-  network: tcp
-  port: 443
-  server: 176.114.95.251
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9a591702-24c7-4abf-9f14-ac59438a64e6
-- name: 19|俄罗斯 028
+- name: 19|俄罗斯 034
   network: ws
   port: 4100
   server: 147.45.253.97
@@ -813,7 +854,7 @@ proxies:
     headers:
       Host: live.ok.ru
     path: /v1
-- name: 19|俄罗斯 029
+- name: 19|俄罗斯 035
   network: tcp
   port: 443
   server: 89.208.113.16
@@ -824,7 +865,7 @@ proxies:
   udp: true
   uuid: adce7c2a-3191-49ae-b61c-9b8258ea1b0e
 - client-fingerprint: chrome
-  name: 19|俄罗斯 030
+  name: 19|俄罗斯 036
   network: xhttp
   port: 8443
   server: 95.129.234.108
@@ -835,18 +876,8 @@ proxies:
   type: vless
   udp: true
   uuid: b229d38c-35ec-4a0b-9c86-8fceba243d6c
-- name: 19|俄罗斯 031
-  network: tcp
-  port: 8083
-  server: 79.137.196.210
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b88166e2-ffef-4739-ad01-1ab2deaaf985
 - client-fingerprint: chrome
-  name: 19|俄罗斯 032
+  name: 19|俄罗斯 037
   network: tcp
   port: 443
   server: 45.13.119.185
@@ -859,7 +890,7 @@ proxies:
   uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|俄罗斯 033
+  name: 19|俄罗斯 038
   network: tcp
   port: 443
   server: 188.225.34.128
@@ -870,7 +901,7 @@ proxies:
   type: vless
   udp: true
   uuid: b9ae9395-c3e4-4212-86b8-d27a92f214dd
-- name: 19|俄罗斯 034
+- name: 19|俄罗斯 039
   network: tcp
   port: 443
   server: 109.120.177.84
@@ -881,7 +912,23 @@ proxies:
   type: vless
   udp: true
   uuid: ba9ddd0d-5ffd-4d40-b76d-df32ecb092a1
-- name: 19|俄罗斯 035
+- client-fingerprint: chrome
+  name: 19|俄罗斯 040
+  network: ws
+  port: 443
+  server: 109.237.97.238
+  servername: v5-4b5.pages.dev
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v5-4b5.pages.dev
+    path: /
+- name: 19|俄罗斯 041
   network: tcp
   port: 443
   server: 95.182.114.74
@@ -893,7 +940,7 @@ proxies:
   uuid: d5948eae-ef1b-45e4-81aa-d27076b56530
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|俄罗斯 036
+  name: 19|俄罗斯 042
   network: tcp
   port: 52006
   server: 94.26.249.216
@@ -905,7 +952,7 @@ proxies:
   udp: true
   uuid: e76dc9ca-b09f-07d0-bd4f-316ee0dce041
 - client-fingerprint: chrome
-  name: 19|俄罗斯 037
+  name: 19|俄罗斯 043
   network: xhttp
   port: 443
   server: 185.126.93.225
@@ -917,7 +964,7 @@ proxies:
   udp: true
   uuid: f04cc810-aaf2-4a7b-8cad-356cdd30d394
 - client-fingerprint: chrome
-  name: 19|俄罗斯 038
+  name: 19|俄罗斯 044
   network: xhttp
   port: 443
   server: 185.126.93.226
@@ -929,7 +976,7 @@ proxies:
   udp: true
   uuid: f04cc810-aaf2-4a7b-8cad-356cdd30d394
 - client-fingerprint: chrome
-  name: 19|俄罗斯 039
+  name: 19|俄罗斯 045
   network: xhttp
   port: 443
   server: 185.126.93.227
@@ -940,9 +987,48 @@ proxies:
   type: vless
   udp: true
   uuid: f04cc810-aaf2-4a7b-8cad-356cdd30d394
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: '19,24|Channel id: @ShadowProxy66-115... #19'
+  network: tcp
+  port: 8443
+  server: 165.231.157.162
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '19,24|Channel id: @ShadowProxy66-116... #15'
+  network: tcp
+  port: 8443
+  server: 165.231.157.163
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: '19,24|Channel id: @ShadowProxy66-116... #11'
+  network: tcp
+  port: 8443
+  server: 165.231.157.170
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|俄罗斯 040
+  name: 19|俄罗斯 049
   network: tcp
   port: 443
   server: 78.159.250.83
@@ -955,7 +1041,7 @@ proxies:
   uuid: f656c4b9-54dc-44cc-a142-e242ce687e56
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|俄罗斯 041
+  name: 19,20|ProxyPool | 🇩🇪 德国 | DEU
   network: tcp
   port: 2053
   server: 94.159.98.82
@@ -965,7 +1051,7 @@ proxies:
   type: vless
   udp: true
   uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-- name: 19|俄罗斯 042
+- name: 19|俄罗斯 051
   network: ws
   port: 443
   server: 87.242.94.43
@@ -980,7 +1066,7 @@ proxies:
     headers:
       Host: 87.242.94.43
     path: /api/v2/session/CAgikYAkk4z7
-- name: 19|俄罗斯 043
+- name: 19|俄罗斯 052
   network: ws
   port: 443
   server: 91.210.169.181
@@ -996,7 +1082,7 @@ proxies:
       Host: wstg.datasynctrue.online
     path: /api/connect
 - client-fingerprint: chrome
-  name: 19|俄罗斯 044
+  name: 19|俄罗斯 053
   network: ws
   port: 2087
   server: 194.76.18.126
@@ -1011,56 +1097,17 @@ proxies:
     headers:
       Host: probabblynot.fazelextremeisreal.com
     path: /
-- alterId: 0
-  cipher: auto
-  name: 19|俄罗斯 046
-  network: ws
-  port: 80
-  server: 195.54.174.18
-  skip-cert-verify: true
-  type: vmess
-  uuid: 6d6f413f-3dc2-4d02-8d35-8b45e39feb72
-  ws-opts:
-    headers:
-      Host: 195.54.174.18
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 19|俄罗斯 047
-  network: http
-  port: 26743
-  server: 194.87.248.27
-  skip-cert-verify: true
-  type: vmess
-  uuid: 59952a8e-b712-4190-d85e-f9aadd65faa0
-- alterId: 64
-  cipher: auto
-  name: 19|俄罗斯 048
-  network: http
-  port: 37672
-  server: 176.119.159.245
-  skip-cert-verify: true
-  type: vmess
-  uuid: 86b4e35c-1061-47b3-8c6c-811d1853a477
-- cipher: aes-256-gcm
-  name: 20|🇷🇺[www.v2nodes.com] ss-RU-1624...
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
-  port: 18443
-  server: 194.87.69.12
-  type: ss
 - cipher: chacha20-ietf-poly1305
   name: 20|🇷🇺[www.v2nodes.com] ss-RU-1163...
   password: VVlAff77CnAU43Aoc5j15Y
   port: 5112
   server: 90.156.203.62
   type: ss
-- auth: b1490307-d693-4392-8f32-a3f7cc139202
-  name: '24,27|🇳🇱 荷兰 | NLD 5 #1'
-  password: b1490307-d693-4392-8f32-a3f7cc139202
-  port: 443
-  server: 193.233.127.209
-  skip-cert-verify: true
-  sni: trendslate.nem-osh-rkp.net
+- name: 24|Rose | 🇷🇺 RU | HYSTERIA2 | 111...
+  password: 41edb44c8e
+  port: 11592
+  server: 103.88.243.142
+  sni: srv-17e124.21freedom.net
   tls: false
   type: hysteria2
 - name: 24|🇷🇺Moscow+@Surfboardv2ray
@@ -1071,124 +1118,296 @@ proxies:
   sni: speedtest.realityforus.com
   tls: false
   type: hysteria2
-- client-fingerprint: firefox
+- name: 24|Rose | 🇷🇺 RU | HYSTERIA2 | 291...
+  password: 41edb44c8e
+  port: 11592
+  server: 103.88.243.142
+  sni: srv-17e124
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 24|🇷🇺234921 | ⚡️Telegram = t.me/S...
-  network: tcp
-  port: 8443
+  name: '24|Channel id: @ShadowProxy66-1 🇩...'
+  network: vless
+  port: 443
   reality-opts:
-    public-key: 0bp35JYK2eOTo5YtjUOxGUHlhBhhy0E7ZVhhnB4qL0M
-    short-id: 79b7e05f18eac8b7
-  server: 89.169.1.183
-  servername: reed.pocketfern.top
+    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+    short-id: d05a120d3506d2cc
+  server: 178.248.236.229
+  servername: 144.hexdey.com
   tls: false
   type: vless
-  uuid: d53f2585-e68d-4832-81c1-c1c0cfc5314f
+  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  ws-opts:
+    path: '%2F'
 - alpn:
   - http/1.1
   client-fingerprint: firefox
-  name: '24|Channel id: @ShadowProxy66-106... #9'
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #5'
   network: ws
   port: 443
-  server: leviko-ru0379.shopingggg.ir
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
+  server: bookend.filnex.baby
+  servername: ferncrest.gerqix.online
   tls: true
   type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   ws-opts:
-    path: '%2F'
-- client-fingerprint: safari
-  grpc-opts:
-    grpc-service-name: grpc
-  name: '24|🇷🇺 Russian Federation @Leviko_... #1'
-  network: grpc
-  port: 445
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  server: leviko-ru4218.shopingggg.ir
-  servername: passport.yandex.ru
-  tls: false
+    headers:
+      Host: bookend.filnex.baby
+    path: '%2Fapi%2Fde1%2Fstream'
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #6'
+  network: ws
+  port: 443
+  server: mintleaf.moltex.click
+  servername: mintleaf.moltex.click
+  tls: true
   type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    path: '%2Fapi%2Fde4%2Fstream'
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #9'
+  network: ws
+  port: 443
+  server: woodgrain.filnex.baby
+  servername: larchbank.elvano.website
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: woodgrain.filnex.baby
+    path: '%2Fapi%2Fde2%2Fstream'
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #10'
+  network: ws
+  port: 443
+  server: sienna.merlano.monster
+  servername: sienna.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: sienna.merlano.monster
+    path: '%2Fapi%2Fde4%2Fstream'
 - alpn:
   - h2
-  client-fingerprint: qq
-  flow: xtls-rprx-vision
-  name: '24|🇷🇺 Russian Federation @Leviko_... #2'
-  network: tcp
-  port: 8443
-  server: leviko-ru0444.shopingggg.ir
-  servername: api-v1-6b09ce88.vmagnum.win
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #12'
+  network: grpc
+  port: 443
+  server: 201.51.12.98
+  servername: vps3.nemnogogo.com
   tls: true
   type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- client-fingerprint: chrome
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #16'
+  network: ws
+  port: 443
+  server: 185.153.198.86
+  servername: vlso5.1d.mom
+  tls: true
+  type: vless
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  ws-opts:
+    headers:
+      Host: vlso5.1d.mom
+    path: '%2Fsocks5%3D888%3A888%40hkip.1d.mom%3A1080'
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #17'
+  network: ws
+  port: 443
+  server: 72.56.238.135
+  servername: ferncrest.gerqix.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: bookend.filnex.baby
+    path: '%2Fapi%2Fde1%2Fstream'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #21'
+  network: tcp
+  port: 443
+  server: 136.148.83.70
+  servername: aszbk-ru-78dc.my-fade.cloud
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+- name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #23'
+  network: ws
+  port: 443
+  server: harbor.gerqix.online
+  servername: moorhen.gerqix.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: harbor.gerqix.online
+    path: '%2Fapi%2Fde1%2Fstream'
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #25'
+  network: ws
+  port: 443
+  server: mintleaf.moltex.click
+  servername: mintleaf.moltex.click
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: mintleaf.moltex.click
+    path: '%2Fapi%2Fde4%2Fstream'
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #26'
+  network: ws
+  port: 443
+  server: 72.56.1.44
+  servername: larchbank.elvano.website
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: woodgrain.filnex.baby
+    path: '%2Fapi%2Fde2%2Fstream'
+- name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #27'
+  network: ws
+  port: 443
+  server: sienna.merlano.monster
+  servername: sienna.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: sienna.merlano.monster
+    path: '%2Fapi%2Fde4%2Fstream'
 - alpn:
   - h2
   client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '24|🇷🇺 Russian Federation @Leviko_... #3'
-  network: tcp
-  port: 8443
-  server: leviko-ru4057.shopingggg.ir
-  servername: api-v1-6b09ce88.vmagnum.win
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #28'
+  network: grpc
+  port: 443
+  server: cobblestone.merlano.monster
+  servername: cobblestone.merlano.monster
   tls: true
   type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-1 🇷...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI
-  server: qq.utiltools.site
-  servername: qq.utiltools.site
-  tls: false
-  type: vless
-  uuid: 4054fdc2-ee80-4419-8a8e-d937df4719e2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-2 🇷...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ZJlfiMh4ebjrTl2_kwAk_zXMAaCiwNS7yMd5XzlUgmI
-  server: yoy-api.bachidze.com
-  servername: yoy-api.bachidze.com
-  tls: false
-  type: vless
-  uuid: 3bb97d46-789b-4229-88f6-9beb222a4137
-- client-fingerprint: firefox
-  name: '24|Channel id: @ShadowProxy66-3 🇷...'
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '24|Channel id: @ShadowProxy66-140... #6'
   network: xhttp
   port: 443
-  reality-opts:
-    public-key: YHPoUNxsml4z6pYt-7djOb1lqnBjxCk4-2mk84pveyc
-    short-id: 3b5b38669a1a51c0
-  server: 136.234.9.92
-  servername: git.medrocket.ru
-  tls: false
+  server: 186.246.8.13
+  servername: wnl.bootless.ru
+  skip-cert-verify: false
+  tls: true
   type: vless
-  uuid: e267bd26-3816-002e-990f-8d6ec83bd25b
+  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
   ws-opts:
-    path: '%2Frepository'
-- client-fingerprint: ios
-  name: '24|Channel id: @ShadowProxy66-160... #9'
-  network: grpc
-  port: 37508
-  reality-opts:
-    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
-    short-id: d3
-  server: 176.57.215.54
-  servername: www.oracle.com
-  tls: false
+    headers:
+      Host: wnl.bootless.ru
+    path: '%2Fapi%2Fv2%2Fstream'
+- name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #30'
+  network: ws
+  port: 443
+  server: woodgrain.filnex.baby
+  servername: larchbank.elvano.website
+  tls: true
   type: vless
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: woodgrain.filnex.baby
+    path: '%2Fapi%2Fde2%2Fstream'
+- grpc-opts:
+    grpc-service-name: glush.de6.v1
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #31'
+  network: grpc
+  port: 443
+  server: sandstone.gerqix.online
+  servername: sandstone.gerqix.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- grpc-opts:
+    grpc-service-name: glush.de5.v1
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #32'
+  network: grpc
+  port: 443
+  server: cobblestone.merlano.monster
+  servername: cobblestone.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #33'
+  network: ws
+  port: 443
+  server: harbor.gerqix.online
+  servername: moorhen.gerqix.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: harbor.gerqix.online
+    path: '%2Fapi%2Fde1%2Fstream'
+- name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #34'
+  network: ws
+  port: 443
+  server: bookend.filnex.baby
+  servername: ferncrest.gerqix.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: bookend.filnex.baby
+    path: '%2Fapi%2Fde1%2Fstream'
+- client-fingerprint: chrome
+  name: '24|RU俄罗斯(v2clash.blog 2026-11.30更... #36'
+  network: ws
+  port: 443
+  server: 38.47.116.125
+  servername: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    path: '%2F'
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-164... #3'
-  network: tcp
+  name: '24|Channel id: @ShadowProxy66-110... #6'
   port: 443
   reality-opts:
     public-key: VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA
@@ -1198,19 +1417,6 @@ proxies:
   tls: false
   type: vless
   uuid: b247d9fc-188a-4d45-86e4-8bc76b5e732b
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '24|Channel id: @ShadowProxy66-168... #3'
-  network: tcp
-  port: 20443
-  reality-opts:
-    public-key: DG904eM7xGecwV_nhjX73c-7g_fGEv8BgjbeAmTE8Bs
-    short-id: 505c94b8c65afb0a
-  server: 185.39.205.182
-  servername: player-2.mx.yndx-cdn.com
-  tls: false
-  type: vless
-  uuid: 114ffca4-c2e6-4eea-8110-52bd041955b3
 - cipher: aes-256-gcm
   name: 28|RU_speednode_0025
   password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p

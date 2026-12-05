@@ -56,7 +56,7 @@ proxies:
   type: vless
   udp: true
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
-- name: '19,20|🏳[www.v2nodes.com] vless- #2'
+- name: 19,20|🇫🇷[www.v2nodes.com] vless-FR-1...
   network: ws
   port: 14430
   server: 138.124.70.41
@@ -129,9 +129,36 @@ proxies:
   skip-cert-verify: true
   type: vmess
   uuid: 48422300-458f-4dbb-b0f5-96f45450ab9f
+- flow: xtls-rprx-vision
+  name: 19|瑞士 007
+  network: ws
+  port: 4423
+  server: 204.11.2.50
+  servername: duny.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 193c06c0-152e-4653-974c-5b2bf02df754
+  ws-opts:
+    headers:
+      Host: duny.com
+    path: /
+- flow: xtls-rprx-vision
+  name: 19|瑞士 008
+  network: tcp
+  port: 5349
+  server: 204.11.2.50
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 193c06c0-152e-4653-974c-5b2bf02df754
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|瑞士 007
+  name: 19|瑞士 009
   network: tcp
   port: 8443
   server: 138.124.244.77
@@ -143,7 +170,7 @@ proxies:
   udp: true
   uuid: 8787dd0a-095a-414e-804f-a7d16a1ae166
 - client-fingerprint: chrome
-  name: 19|瑞士 008
+  name: 19|瑞士 010
   network: tcp
   port: 443
   server: 179.43.187.67
@@ -154,7 +181,7 @@ proxies:
   type: vless
   udp: true
   uuid: 9dd38d60-e683-47c6-bd53-d71bdfee78f3
-- name: 19|瑞士 009
+- name: 19|瑞士 011
   network: tcp
   port: 2086
   server: 138.124.123.127
@@ -182,6 +209,20 @@ proxies:
   port: 19999
   server: 79.127.184.104
   type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '20,27|🇺🇸 美国 | USA 6 #1'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+    short-id: 8b8dd8a1c0c468d3
+  server: 48.102.48.94
+  servername: ch.primarymaster.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
 - client-fingerprint: firefox
   name: 24|🇨🇭 机场推荐:dafei.de 瑞士 06
   network: xhttp

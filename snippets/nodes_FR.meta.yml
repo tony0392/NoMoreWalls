@@ -357,6 +357,21 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
     path: /
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 15|D🔴🇫🇷hos[🎮🐙🔍]_dokng.com_453f91e...
+  network: tcp
+  packet-encoding: xudp
+  port: 2092
+  reality-opts:
+    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
+    short-id: 716b7eba38125f3a
+  server: 185.71.216.177
+  servername: www.apple.com
+  tls: true
+  type: vless
+  uuid: ca21222b-caf1-4418-b404-345ea713daa4
+  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: 19|法国 001
@@ -452,7 +467,7 @@ proxies:
   name: 19|法国 007
   network: tcp
   port: 1270
-  server: 46.105.222.155
+  server: 79.137.99.183
   skip-cert-verify: true
   tls: true
   type: vmess
@@ -462,7 +477,7 @@ proxies:
   name: 19|法国 008
   network: tcp
   port: 1270
-  server: 46.105.222.157
+  server: 46.105.222.155
   skip-cert-verify: true
   tls: true
   type: vmess
@@ -471,11 +486,12 @@ proxies:
   cipher: auto
   name: 19|法国 009
   network: tcp
-  port: 8080
-  server: 62.106.95.126
+  port: 1270
+  server: 46.105.222.157
   skip-cert-verify: true
+  tls: true
   type: vmess
-  uuid: 899ef5bb-f5e8-45d1-a5fd-5e35cf3f9a92
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 19|法国 010
@@ -521,7 +537,39 @@ proxies:
   type: vless
   udp: true
   uuid: 4283865b-7145-44d3-9855-96298c47424d
-- name: 19|法国 014
+- client-fingerprint: unsafe
+  name: 19|法国 014
+  network: ws
+  port: 443
+  server: 62.106.70.68
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
+- client-fingerprint: unsafe
+  name: 19|法国 015
+  network: ws
+  port: 443
+  server: 62.106.75.37
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
+- name: 19|法国 016
   network: tcp
   port: 39244
   server: 192.248.182.183
@@ -531,7 +579,7 @@ proxies:
   type: vless
   udp: true
   uuid: 5fc7563b-552d-417f-9409-08ef92284599
-- name: 19|法国 015
+- name: 19|法国 017
   network: grpc
   port: 8880
   server: 151.115.164.134
@@ -541,7 +589,7 @@ proxies:
   type: vless
   udp: true
   uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: 19|法国 016
+- name: 19|法国 018
   network: grpc
   port: 8880
   server: 151.115.164.43
@@ -551,7 +599,7 @@ proxies:
   type: vless
   udp: true
   uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: 19|法国 017
+- name: 19|法国 019
   network: grpc
   port: 8880
   server: 151.115.165.172
@@ -561,7 +609,7 @@ proxies:
   type: vless
   udp: true
   uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: 19|法国 018
+- name: 19|法国 020
   network: grpc
   port: 8880
   server: 151.115.166.68
@@ -571,7 +619,7 @@ proxies:
   type: vless
   udp: true
   uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: 19|法国 019
+- name: 19|法国 021
   network: grpc
   port: 8880
   server: 151.115.167.188
@@ -581,7 +629,7 @@ proxies:
   type: vless
   udp: true
   uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: 19|法国 020
+- name: 19|法国 022
   network: grpc
   port: 8880
   server: 151.115.167.190
@@ -591,19 +639,17 @@ proxies:
   type: vless
   udp: true
   uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- client-fingerprint: chrome
-  name: 19|法国 021
-  network: grpc
-  port: 443
-  server: 185.126.67.30
-  servername: de4.omgcloud.ru
+- name: 19|法国 023
+  network: tcp
+  port: 20302
+  server: 83.136.209.155
   skip-cert-verify: false
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
-- name: 19|法国 022
+  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
+- name: 19|法国 024
   network: ws
   port: 2087
   server: 94.140.0.74
@@ -618,7 +664,17 @@ proxies:
     headers:
       Host: aza002.vaslbash.site
     path: /
-- name: 19|法国 023
+- name: 19|法国 025
+  network: tcp
+  port: 22222
+  server: 15.188.109.188
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|法国 026
   network: tcp
   port: 22222
   server: 15.188.137.70
@@ -628,7 +684,7 @@ proxies:
   type: vless
   udp: true
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 19|法国 024
+- name: 19|法国 027
   network: tcp
   port: 22222
   server: 15.188.166.102
@@ -638,7 +694,7 @@ proxies:
   type: vless
   udp: true
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 19|法国 025
+- name: 19|法国 028
   network: tcp
   port: 22222
   server: 15.236.98.9
@@ -648,7 +704,7 @@ proxies:
   type: vless
   udp: true
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 19|法国 026
+- name: 19|法国 029
   network: tcp
   port: 22223
   server: 15.236.98.9
@@ -658,7 +714,7 @@ proxies:
   type: vless
   udp: true
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 19|法国 027
+- name: 19|法国 030
   network: tcp
   port: 22224
   server: 15.236.98.9
@@ -668,7 +724,7 @@ proxies:
   type: vless
   udp: true
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 19|法国 028
+- name: 19|法国 031
   network: tcp
   port: 22223
   server: 15.237.102.10
@@ -678,10 +734,10 @@ proxies:
   type: vless
   udp: true
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 19|法国 029
+- name: 19|法国 032
   network: tcp
   port: 22222
-  server: 35.181.182.149
+  server: 15.237.230.48
   skip-cert-verify: false
   tfo: false
   tls: true
@@ -690,7 +746,7 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
 - alterId: 0
   cipher: auto
-  name: 19|法国 030
+  name: 19|法国 033
   network: ws
   port: 443
   server: 91.134.8.88
@@ -704,7 +760,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 19|法国 031
+  name: 19|法国 034
   network: ws
   port: 443
   server: 91.134.8.92
@@ -718,7 +774,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 19|法国 032
+  name: 19|法国 035
   network: ws
   port: 443
   server: 91.134.8.93
@@ -732,7 +788,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 19|法国 033
+  name: 19|法国 036
   network: ws
   port: 443
   server: 91.134.8.100
@@ -746,7 +802,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 19|法国 034
+  name: 19|法国 037
   network: ws
   port: 443
   server: 91.134.8.102
@@ -760,7 +816,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 19|法国 035
+  name: 19|法国 038
   network: ws
   port: 443
   server: 146.59.118.250
@@ -774,7 +830,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 19|法国 036
+  name: 19|法国 039
   network: ws
   port: 443
   server: 146.59.55.50
@@ -788,7 +844,7 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: 19|法国 037
+  name: 19|法国 040
   network: ws
   port: 443
   server: 146.59.70.146
@@ -802,7 +858,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 19|法国 038
+  name: 19|法国 041
   network: ws
   port: 443
   server: 146.59.85.226
@@ -814,6 +870,26 @@ proxies:
     headers:
       Host: pelang.org
     path: linkvws
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 20|🇫🇷_FR_法国_IPV4
+  password: dongtaiwang.com
+  port: 24667
+  server: 62.210.124.132
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- cipher: aes-256-gcm
+  name: 20|🇫🇷[www.v2nodes.com] ss-FR-1616...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  type: ss
 - cipher: aes-256-gcm
   name: 20|🇫🇷[www.v2nodes.com] ss-FR-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -830,32 +906,20 @@ proxies:
   name: '20|🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
   name: '20|🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 167.17.64.175
+  type: ss
+- cipher: aes-256-gcm
+  name: '20|🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 167.17.64.22
   type: ss
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '20|🇫🇷 法国 | FRA #1'
-  network: xhttp
-  port: 443
-  server: 45.67.215.59
-  servername: mama147.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: c00e621e-4292-4800-a9e4-a0e6c3e32534
-  xhttp-opts:
-    host: mama147.baklajann.ru
-    mode: auto
-    path: /
 - name: '20,28|FR_speednode_0007 #1'
   port: 6103
   server: 87.98.174.157
@@ -863,6 +927,20 @@ proxies:
   tls: true
   type: http
   udp: true
+- client-fingerprint: chrome
+  name: 20|🇫🇷 法国 | FRA
+  network: ws
+  port: 443
+  server: pub.plumstatic.com
+  servername: pub.plumstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  ws-opts:
+    headers:
+      Host: pub.plumstatic.com
+    path: /ws
 - name: 23|法国[01]
   password: 4568465a-a435-4569-b3ab-7f606018474f
   port: 443
@@ -905,20 +983,6 @@ proxies:
   udp: true
   uuid: 491ce522-7923-41ad-869f-df74539af6e0
   xudp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 27|🇫🇷 法国 | FRA
-  network: tcp
-  port: 8080
-  reality-opts:
-    public-key: VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis
-    short-id: 9aedd2b94769
-  server: fd.xevpuk.ir
-  servername: graphs.4cdn.de
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5af36049-9035-e0ff-2068-fe92987e5b17
 - client-fingerprint: chrome
   name: 29|FR_Paris_Amazon Technologies I...
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z

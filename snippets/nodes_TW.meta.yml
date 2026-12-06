@@ -39,40 +39,21 @@ proxies:
   type: vmess
   udp: true
   uuid: 21629fa5-8a06-4c2c-bdaa-85a6fe5222d5
-- name: 8|🇹🇼TW_125
-  password: 3f5bc61547b1f0d9
-  port: 443
-  server: 125.227.86.47
-  type: trojan
-- name: 8|🇹🇼TW_126
-  password: 0a9f1f5a397bd427
-  port: 443
-  server: 125.227.86.47
-  type: trojan
-- name: 8|🇹🇼TW_127
-  password: 0a9f1f5a397bd427
-  port: 443
-  server: 125.227.86.46
-  type: trojan
-- name: 8|🇹🇼TW_128
-  password: 0a9f1f5a397bd427
-  port: 443
-  server: 125.227.86.45
-  type: trojan
-- name: 8|🇹🇼TW_129
-  password: 3f5bc61547b1f0d9
-  port: 443
-  server: 125.227.86.46
-  type: trojan
-- name: 8|🇹🇼TW_130
-  password: 3f5bc61547b1f0d9
-  port: 443
-  server: 125.227.86.48
-  type: trojan
-- name: 13,20|🇹🇼 🇨🇳 台湾 | TWN 4
+- name: 13,20|🇹🇼_TW_台湾_IPV4 (2)
   password: 2902c46c8493
   port: 443
   server: rtifgjdr.df6h451rh.xin
+  servername: docs.microsoft.com
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  tls: true
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: '13,20,25,27|🇹🇼 🇨🇳 台湾 | TWN #1'
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
   servername: docs.microsoft.com
   skip-cert-verify: true
   sni: docs.microsoft.com
@@ -93,19 +74,81 @@ proxies:
   type: vless
   udp: true
   uuid: 31a40f42-4ad6-4a32-a760-71102b459584
-- client-fingerprint: chrome
-  name: '13,20,25,27|🇹🇼 🇨🇳 台湾 | TWN 3 #1'
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  servername: docs.microsoft.com
-  skip-cert-verify: true
-  sni: docs.microsoft.com
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 14|TW台湾(mibei77.com 米贝节点分享) (4)
+  port: 47396
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  skip-cert-verify: false
+  sni: swdist.apple.com
   tls: true
-  type: anytls
+  type: vless
   udp: true
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 14|TW台湾(mibei77.com 米贝节点分享) (7)
+  port: 19482
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  skip-cert-verify: false
+  sni: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 14|TW台湾(mibei77.com 米贝节点分享) (9)
+  port: 19482
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  skip-cert-verify: false
+  sni: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 14|TW台湾(mibei77.com 米贝节点分享) (10)
+  port: 19482
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  skip-cert-verify: false
+  sni: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
+- grpc-opts:
+    grpc-service-name: vless-grpc-reality
+  name: 14|TW台湾(mibei77.com 米贝节点分享) (11)
+  network: grpc
+  port: 8443
+  server: 212.115.55.88
+  servername: lesnoy-cherdak.duckdns.org
+  skip-cert-verify: false
+  sni: lesnoy-cherdak.duckdns.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
 - client-fingerprint: chrome
-  name: '20,25,27|🇹🇼 🇨🇳 台湾 | TWN 4 #1'
+  name: '20,25|🇹🇼 台湾|@ripaojiedian #1'
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -115,6 +158,30 @@ proxies:
   tls: true
   type: anytls
   udp: true
+- name: 20|🇹🇼[www.v2nodes.com] trojan-TW-...
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: /images
+- name: '20|🇹🇼[www.v2nodes.com] trojan-TW-... #1'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: t2w2t2w2.bpca2026.top
+  skip-cert-verify: true
+  sni: t2w2t2w2.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: t2w2t2w2.bpca2026.top
+    path: /images
 - name: '20,25|🇹🇼 台湾3|@ripaojiedian #1'
   password: 2902c46c8493
   port: 443
@@ -123,13 +190,33 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- auth: YlijfGmWucFyK7CWFSvhzNw9
+- auth: kmFFq58o-3S3CApfRMdeNjnA
   name: 20,25|🇹🇼 台湾4|@ripaojiedian
-  password: YlijfGmWucFyK7CWFSvhzNw9
+  password: kmFFq58o-3S3CApfRMdeNjnA
   port: 443
-  server: sky1.tw.fastline0927.com
+  server: sky2.tw.fastline0927.com
   skip-cert-verify: true
-  sni: sky1.tw.fastline0927.com
+  sni: sky2.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: VY9hhRzFmJB5-lsWGx7BZwop
+  name: 20,25|🇹🇼 台湾7|@ripaojiedian
+  password: VY9hhRzFmJB5-lsWGx7BZwop
+  port: 443
+  server: se1.tw.fastline0927.com
+  skip-cert-verify: true
+  sni: se1.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: APvw2anQUzbMc2SW8xa4dlyC
+  name: 20,25|🇹🇼 台湾9|@ripaojiedian
+  password: APvw2anQUzbMc2SW8xa4dlyC
+  port: 443
+  server: xw600.tw.fastinterbf.com
+  skip-cert-verify: true
+  sni: xw600.tw.fastinterbf.com
   tls: false
   type: hysteria2
   udp: true
@@ -144,35 +231,119 @@ proxies:
   type: vmess
   udp: true
   uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
-- client-fingerprint: chrome
-  name: '24|TW台湾(v2clash.blog 2026-11.30更新... #1'
+- name: '24|TG@proxyshareCN #17'
   network: ws
   port: 443
-  server: 172.66.0.118
-  servername: mao.kipfelmao.de5.net
+  server: 34y35554.cloudflare.182682.xyz
+  servername: tw1.bbusxxxh.top
   tls: true
   type: vless
-  uuid: 30610baf-4645-4c7b-9a22-0d0a0a79eab5
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   ws-opts:
     headers:
-      Host: mao.kipfelmao.de5.net
-    path: '%2Fapi%2Fv1%2Fguests%2Fprofiles%2F5de14443985f%2F'
+      Host: tw1.bbusxxxh.top
+    path: '%2Fimages'
+- name: 24|zhuhai.uk 🇹🇼台湾 03
+  network: ws
+  port: 443
+  server: 85.237.207.141
+  servername: eeeccc.tkgogocsgo.top
+  tls: true
+  type: vless
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  ws-opts:
+    headers:
+      Host: eeeccc.tkgogocsgo.top
+    path: '%2Fimages'
+- name: 24|zhuhai.uk 🇹🇼台湾 05
+  network: ws
+  port: 443
+  server: 140.235.39.162
+  servername: eeeccc.ttttlefjljl.xyz
+  tls: true
+  type: vless
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  ws-opts:
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+    path: '%2Fimages'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 25|🇹🇼 台湾5|@ripaojiedian
+  name: '24|zhuhai.uk 🇹🇼台湾 05 #1'
+  network: tcp
+  port: 51283
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  tls: false
+  type: vless
+  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 25|🇹🇼 台湾1|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: 5524f861c3b5d537
-  server: sky1.tw.fastline0927.com
+    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
+    short-id: dd15c2dcc096ae67
+  server: sky2.tw.fastline0927.com
   servername: www.apple.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 25|🇹🇼 台湾5|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
+    short-id: dabd7ab0701e8e66
+  server: xw1.tw.fastline0927.com
+  servername: www.hdtou.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 25|🇹🇼 台湾6|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ildWsvggGwooyfw00t-m-sDbYorhHKZ7ZMFfpPHfxnA
+    short-id: 6421c05faa2eddd7
+  server: se1.tw.fastline0927.com
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a5548a6-411f-40b0-884f-546e30771741
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 25|🇹🇼 台湾8|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
+    short-id: 7dfc093ffd580612
+  server: xw600.tw.fastinterbf.com
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
 - name: '26|🟢🇹🇼[🎬🤖📺🔍]_github.com/Ruk1ng001... #16'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
@@ -504,18 +675,3 @@ proxies:
   type: ss
   udp: true
   udp-over-tcp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 28|TW_speednode_0026
-  network: tcp
-  port: 47396
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7

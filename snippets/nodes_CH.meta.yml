@@ -15,7 +15,7 @@ proxies:
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '6,24|未命名 #178'
+  name: '6,24|未命名 #183'
   network: vless
   port: 8443
   reality-opts:
@@ -42,6 +42,18 @@ proxies:
   type: vless
   udp: true
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
+- client-fingerprint: firefox
+  name: '12,24|未命名 #26'
+  network: vless
+  port: 443
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  server: bdc5a0t.lt3.h1clayd.click
+  servername: bdc5a0t.lt3.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 13|CH丨yoyapai.com
@@ -88,7 +100,7 @@ proxies:
   type: vless
   udp: true
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
-- name: '19,20|🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+- name: 19|瑞士 001
   network: ws
   port: 14430
   server: 138.124.70.41
@@ -103,7 +115,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: 19,20|🇸🇪[www.v2nodes.com] vless-SE-1...
+  name: 19|瑞士 002
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -152,43 +164,28 @@ proxies:
     headers:
       Host: nbhhh.mrcool.kdns.fr
     path: /proxyip=3cfb8e26.tp30304.ip.090227.xyz
+- client-fingerprint: chrome
+  name: 19|瑞士 006
+  network: grpc
+  port: 443
+  server: 91.108.189.10
+  servername: 91-108-189-10.sslip.io
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
 - alterId: 0
   cipher: auto
-  name: 19|瑞士 006
+  name: 19|瑞士 007
   network: tcp
   port: 38998
   server: 178.83.45.29
   skip-cert-verify: true
   type: vmess
   uuid: 48422300-458f-4dbb-b0f5-96f45450ab9f
-- flow: xtls-rprx-vision
-  name: 19|瑞士 007
-  network: ws
-  port: 4423
-  server: 204.11.2.50
-  servername: duny.com
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 193c06c0-152e-4653-974c-5b2bf02df754
-  ws-opts:
-    headers:
-      Host: duny.com
-    path: /
-- flow: xtls-rprx-vision
-  name: 19|瑞士 008
-  network: tcp
-  port: 5349
-  server: 204.11.2.50
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 193c06c0-152e-4653-974c-5b2bf02df754
-- name: 19|瑞士 009
+- name: 19|瑞士 008
   network: ws
   port: 2032
   server: turkey.nyanners.ir
@@ -205,7 +202,7 @@ proxies:
     path: /audio
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|瑞士 010
+  name: 19|瑞士 009
   network: tcp
   port: 8443
   server: 138.124.244.77
@@ -217,7 +214,7 @@ proxies:
   udp: true
   uuid: 8787dd0a-095a-414e-804f-a7d16a1ae166
 - client-fingerprint: chrome
-  name: 19|瑞士 011
+  name: 19|瑞士 010
   network: tcp
   port: 443
   server: 179.43.187.67
@@ -228,7 +225,7 @@ proxies:
   type: vless
   udp: true
   uuid: 9dd38d60-e683-47c6-bd53-d71bdfee78f3
-- name: 19|瑞士 012
+- name: 19|瑞士 011
   network: tcp
   port: 2086
   server: 138.124.123.127
@@ -238,26 +235,24 @@ proxies:
   type: vless
   udp: true
   uuid: b6606cb0-e15d-4813-94af-985028c4b9f3
-- cipher: aes-256-gcm
-  name: 20|🇨🇭[www.v2nodes.com] ss-CH-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.127
-  type: ss
-- cipher: aes-256-gcm
-  name: 20|🇨🇭[www.v2nodes.com] ss-CH-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.251
-  type: ss
-- cipher: aes-256-gcm
-  name: '20|🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.104
-  type: ss
 - client-fingerprint: chrome
-  name: 24|zhuhai.uk 🇨🇭瑞士
+  name: 19|瑞士 012
+  network: ws
+  port: 443
+  server: 194.147.173.117
+  servername: uk1.connectsuite.org
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  ws-opts:
+    headers:
+      Host: uk1.connectsuite.org
+    path: /cdn-cgi/ws
+- client-fingerprint: chrome
+  name: '24|TG@proxyshareCN #55'
   network: ws
   port: 443
   server: 194.147.173.117

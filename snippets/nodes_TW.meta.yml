@@ -39,13 +39,15 @@ proxies:
   type: vmess
   udp: true
   uuid: 21629fa5-8a06-4c2c-bdaa-85a6fe5222d5
-- name: 8|🇹🇼TW_149
+- name: 8,25|🇹🇼 台湾1|@ripaojiedian
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
   server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
   type: trojan
-- name: 13,20|🇹🇼_TW_台湾_IPV4 (3)
+  udp: true
+- name: 13,27|🇹🇼 🇨🇳 台湾 | TWN
   password: 2902c46c8493
   port: 443
   server: rtifgjdr.df6h451rh.xin
@@ -56,7 +58,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 13,20,25,27|🇹🇼 🇨🇳 台湾 | TWN
+  name: 13,25|🇹🇼 台湾2|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -153,25 +155,6 @@ proxies:
   type: vless
   udp: true
   uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
-- client-fingerprint: chrome
-  name: '20,25|🇹🇼 台湾|@ripaojiedian #1'
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  servername: px.ads.linkedin.com
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  tls: true
-  type: anytls
-  udp: true
-- name: 20,25,27|🇹🇼 🇨🇳 台湾 | TWN 2
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
 - alterId: 0
   cipher: auto
   name: 21|_TW_
@@ -183,42 +166,6 @@ proxies:
   type: vmess
   udp: true
   uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
-- name: '24|TG@proxyshareCN #17'
-  network: ws
-  port: 443
-  server: 34y35554.cloudflare.182682.xyz
-  servername: tw1.bbusxxxh.top
-  tls: true
-  type: vless
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: tw1.bbusxxxh.top
-    path: '%2Fimages'
-- name: '24|TG@proxyshareCN #62'
-  network: ws
-  port: 443
-  server: 85.237.207.141
-  servername: eeeccc.tkgogocsgo.top
-  tls: true
-  type: vless
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: eeeccc.tkgogocsgo.top
-    path: '%2Fimages'
-- name: '24|TG@proxyshareCN #39'
-  network: ws
-  port: 443
-  server: 140.235.39.162
-  servername: eeeccc.ttttlefjljl.xyz
-  tls: true
-  type: vless
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-    path: '%2Fimages'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 24,28|TW_speednode_0026
@@ -236,7 +183,7 @@ proxies:
   uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '24|zhuhai.uk 🇹🇼台湾 05 #1'
+  name: 24|zhuhai.uk 🇹🇼台湾 05
   network: tcp
   port: 51283
   reality-opts:
@@ -260,6 +207,23 @@ proxies:
   tls: false
   type: vless
   uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+- name: 25|🇹🇼 台湾3|@ripaojiedian
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: 25|🇹🇼 台湾|@ripaojiedian
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
 - name: '26|🟢🇹🇼[🎬🤖📺🔍]_github.com/Ruk1ng001... #16'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443

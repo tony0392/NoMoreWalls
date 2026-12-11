@@ -87,17 +87,21 @@ proxies:
   type: vless
   udp: true
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
-- name: 15|D🔴🇨🇭hos[🤖💬🔮🧩]_dokng.com_2a1b7b...
-  port: 9443
-  server: 37.120.213.210
-  skip-cert-verify: true
-  sub_tag: R002-260618
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 15|A🟢🇨🇭res[🤖💬🔮🧩]_dokng.com_769f32...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4
+  server: 176.108.255.190
+  servername: cloud.somoni-network.work
   tls: true
-  type: http
-  udp: true
+  type: vless
+  uuid: 851608cf-695a-000a-856c-9459172a3798
   x-toolall-mihomo: true
 - client-fingerprint: firefox
-  name: 15,27|🇨🇭 瑞士 | CHE
+  name: 15|A🟢🇨🇭res[🤖💬🔮🧩]_dokng.com_2247ac...
   network: tcp
   port: 443
   reality-opts:
@@ -110,8 +114,42 @@ proxies:
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   x-toolall-mihomo: true
+- name: 15|D🔴🇨🇭hos[🤖💬🧩📺]_dokng.com_8d22fc...
+  password: ''
+  port: 9443
+  server: 149.88.27.33
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 19|瑞士 001
+  network: ws
+  port: 14430
+  server: 138.124.70.41
+  servername: 138.124.70.41
+  tls: false
+  type: vless
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  ws-opts:
+    headers:
+      Host: 138.124.70.41
+    path: /vless
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: 19|瑞士 002
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
 - client-fingerprint: chrome
-  name: 19|瑞士 001
+  name: 19|瑞士 003
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -126,7 +164,7 @@ proxies:
   http-opts:
     path:
     - /@monacoVPN@monacoVPN@monacoVPN@monacoVPN
-  name: 19|瑞士 002
+  name: 19|瑞士 004
   network: http
   packet-encoding: xudp
   port: 22
@@ -136,7 +174,7 @@ proxies:
   type: vless
   udp: true
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 19|瑞士 003
+- name: 19|瑞士 005
   network: ws
   packet-encoding: xudp
   port: 443
@@ -151,6 +189,89 @@ proxies:
     headers:
       Host: nbhhh.mrcool.kdns.fr
     path: /proxyip=3cfb8e26.tp30304.ip.090227.xyz
+- alterId: 0
+  cipher: auto
+  name: 19|瑞士 006
+  network: tcp
+  port: 38998
+  server: 178.83.45.29
+  skip-cert-verify: true
+  type: vmess
+  uuid: 48422300-458f-4dbb-b0f5-96f45450ab9f
+- client-fingerprint: chrome
+  name: 19|瑞士 007
+  network: xhttp
+  port: 443
+  server: 138.124.6.228
+  servername: fi1.internium.forum
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 46b43ca5-c192-4e45-9515-f393ed9835b0
+- client-fingerprint: chrome
+  name: 19|瑞士 008
+  network: xhttp
+  port: 443
+  server: pl1.internium.forum
+  servername: pl1.internium.forum
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 46b43ca5-c192-4e45-9515-f393ed9835b0
+- name: 19|瑞士 009
+  network: ws
+  port: 2032
+  server: turkey.nyanners.ir
+  servername: turkey.nyanners.ir
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 555bd59a-07db-4f19-868a-6f514d06947f
+  ws-opts:
+    headers:
+      Host: turkey.nyanners.ir
+    path: /audio
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 19|瑞士 010
+  network: tcp
+  port: 8443
+  server: 138.124.244.77
+  servername: fi1.hys.braidx.tech
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8787dd0a-095a-414e-804f-a7d16a1ae166
+- client-fingerprint: chrome
+  name: 19|瑞士 011
+  network: tcp
+  port: 443
+  server: 179.43.187.67
+  servername: portal.mavexa.ir
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9dd38d60-e683-47c6-bd53-d71bdfee78f3
+- name: 19|瑞士 012
+  network: tcp
+  port: 2086
+  server: 138.124.123.127
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b6606cb0-e15d-4813-94af-985028c4b9f3
 - client-fingerprint: chrome
   name: '24|TG@proxyshareCN #40'
   network: ws

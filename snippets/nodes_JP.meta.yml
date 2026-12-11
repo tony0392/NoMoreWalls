@@ -674,16 +674,26 @@ proxies:
   type: vless
   udp: true
   uuid: 0afc6426-606c-48e7-bd70-3c424a416842
-- name: 8|🇯🇵JP_72
+- name: 8|🇯🇵JP_77
+  password: JA96378052
+  port: 443
+  server: 54.178.60.95
+  type: trojan
+- name: 8|🇯🇵JP_78
   password: ND91608427
   port: 443
   server: 18.179.31.199
   type: trojan
-- name: 8|🇯🇵JP_73
-  password: ND91608427
-  port: 443
-  server: happy-mutt.rooster465.autos
+- name: 12,15,27|🇩🇪 德国 | DEU
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  tls: true
   type: trojan
+  udp: true
+  x-toolall-mihomo: true
 - name: 13|JP丨yoyapai.com
   network: ws
   port: 443
@@ -774,7 +784,7 @@ proxies:
   type: vless
   udp: true
   uuid: 12e35bfe-1e79-4cf1-8a8e-22a242e97408
-- name: 15|D🔴🇯🇵mob[🤖💬🔮🎮]_dokng.com_0f4839...
+- name: 15|D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_52ae6d...
   password: ''
   port: 443
   server: fan.571589.xyz
@@ -785,13 +795,32 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 15|D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_3b7f40...
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 15|C🟠🇯🇵hos[🤖💬🎵🎮]_dokng.com_e62ad1...
   port: 443
-  server: fan.587475.xyz
+  server: 64.110.117.244
+  servername: oracle.hdgame.top
   skip-cert-verify: true
-  sni: fan.587475.xyz
   tls: true
-  type: http
+  type: vless
+  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+  x-toolall-mihomo: true
+- client-fingerprint: edge
+  name: 15|D🔴🇯🇵hos[🤖💬🎮🔍]_dokng.com_68b2ea...
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.21.70.21
+  servername: jp3.yohototo.top
+  tls: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
+  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: 19|日本 001
@@ -1215,6 +1244,20 @@ proxies:
   cipher: auto
   name: 19|日本 035
   network: ws
+  port: 443
+  server: fullaccesstojapannetsubnode1.azurewebsites.net
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
+  ws-opts:
+    headers:
+      Host: fullaccesstojapannetsubnode1.azurewebsites.net
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: 19|日本 036
+  network: ws
   port: 80
   server: 103.35.188.226
   skip-cert-verify: true
@@ -1226,7 +1269,211 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: 19|日本 036
+  name: 19|日本 039
+  network: ws
+  port: 443
+  server: 146.56.162.25
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+  ws-opts:
+    headers:
+      Host: lg30.cfcdn3.xyz
+    path: /ray
+- alterId: 0
+  cipher: auto
+  name: 19|日本 040
+  network: ws
+  port: 443
+  server: 172.105.223.136
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 8964ea79-1422-460e-b6e2-a16e83a22aab
+  ws-opts:
+    headers:
+      Host: www.microsoft.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 19|日本 041
+  network: ws
+  port: 443
+  server: 124.156.225.184
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 7a010436-7b4a-4e65-ade4-844ba074ad58
+  ws-opts:
+    headers:
+      Host: azjp.pengui.xyz
+    path: /
+- alterId: 4
+  cipher: auto
+  name: 19|日本 042
+  network: ws
+  port: 443
+  server: 202.61.141.130
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
+  ws-opts:
+    headers:
+      Host: 202.61.141.130
+    path: /
+- client-fingerprint: chrome
+  name: 19|日本 043
+  network: ws
+  port: 443
+  server: 139.162.91.182
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
+  name: 19|日本 044
+  network: ws
+  port: 443
+  server: 172.105.197.24
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
+  name: 19|日本 045
+  network: ws
+  port: 443
+  server: 139.162.91.247
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
+  name: 19|日本 046
+  network: ws
+  port: 443
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: 19|日本 047
+  network: ws
+  port: 8880
+  server: 156.238.18.221
+  servername: inaslnyekosshernist.borogomsho12pa34.kiling-spoooky---dude.spikevpn.cfd.
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1806567a-fdd6-47dd-d0fd-b1459853a240
+  ws-opts:
+    headers:
+      Host: inaslnyekosshernist.borogomsho12pa34.kiling-spoooky---dude.spikevpn.cfd.
+    path: /telegram-
+- name: 19|日本 048
+  network: tcp
+  port: 10000
+  server: 14.137.238.40
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 431fe973-a43a-4fac-bf83-2a772e0d0625
+- client-fingerprint: chrome
+  name: 19|日本 049
+  network: grpc
+  port: 443
+  server: 150.40.126.36
+  servername: static-7wpa.sagereef.org
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- client-fingerprint: chrome
+  name: 19|日本 050
+  network: grpc
+  port: 443
+  server: static-7wpa.sagereef.org
+  servername: static-7wpa.sagereef.org
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- name: 19|日本 051
+  network: tcp
+  port: 443
+  server: 134.122.154.210
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f549a50-4655-46b6-962d-183cfc532fc9
+- name: 19|日本 052
+  network: tcp
+  port: 443
+  server: 137.220.221.179
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: a16a3336-c9ab-489f-9b85-c973f5e2cfa4
+- name: 19|日本 053
+  network: ws
+  port: 443
+  server: 151.101.109.223
+  servername: pan1.global.ssl.fastly.net
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: c8541f02-4efd-401d-beb7-dc017b12ee94
+  ws-opts:
+    headers:
+      Host: pan1.global.ssl.fastly.net
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 19|日本 054
   network: tcp
   port: 49499
   server: 139.162.125.97
@@ -1235,86 +1482,13 @@ proxies:
   uuid: 3ce1d2e3-0e1b-4b00-921b-fcc0f8abe1f6
 - alterId: 0
   cipher: auto
-  name: 19|日本 037
+  name: 19|日本 055
   network: tcp
   port: 14935
   server: 167.179.111.237
   skip-cert-verify: true
   type: vmess
   uuid: e961894f-8e90-472f-98d3-09402e4be453
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 19|日本 038
-  network: tcp
-  port: 443
-  server: 133.167.38.153
-  servername: glc-jp1.windowsupdatea.com
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2e8a036a-f353-4de7-8889-32eadb936822
-- name: 19|日本 039
-  network: grpc
-  port: 8880
-  server: 103.231.75.129
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: df0680ca-e43c-498d-ed86-8e196eedd012
-- name: 19|日本 040
-  network: grpc
-  port: 8880
-  server: 103.231.75.74
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: df0680ca-e43c-498d-ed86-8e196eedd012
-- name: 19|日本 041
-  network: grpc
-  port: 8880
-  server: 103.35.189.146
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: df0680ca-e43c-498d-ed86-8e196eedd012
-- name: 19|日本 042
-  network: grpc
-  port: 8880
-  server: 85.208.110.205
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: df0680ca-e43c-498d-ed86-8e196eedd012
-- name: 19|日本 043
-  network: grpc
-  port: 8880
-  server: 85.208.110.217
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: df0680ca-e43c-498d-ed86-8e196eedd012
-- name: 19|日本 044
-  network: grpc
-  port: 8880
-  server: 85.208.110.41
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: df0680ca-e43c-498d-ed86-8e196eedd012
 - client-fingerprint: chrome
   name: 21|🇵_JP_
   network: ws
@@ -1500,26 +1674,6 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: 25|🇯🇵 日本2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  server: 139.162.91.247
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
   name: 25|🇯🇵 日本|@ripaojiedian
   network: ws
   port: 443
@@ -1539,6 +1693,22 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 25|🇯🇵 日本2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: 8cba9f8699227340
+  server: 107.148.2.129
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6feca70f-302a-4cfe-ad53-f6ac8c15c54f
 - name: 26|🟢🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001...
   password: C79F45C4-3A2A-2FC5-5DC7-B9DD307945F7
   port: 20033
@@ -1823,29 +1993,3 @@ proxies:
   tls: true
   type: http
   username: b4e40aa2-74a1-11ed-b0b5-f23c9164ca5d
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 27|🇯🇵 日本 | JPN
-  network: tcp
-  port: 54321
-  reality-opts:
-    public-key: lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs
-    short-id: 28b45d31
-  server: aws-hk.nekocloud.pw
-  servername: download-porter.hoyoverse.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5156b999-b946-4d6f-a17f-91df2d1101dc
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 27|🇯🇵 日本 | JPN 2
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  server: 64.110.117.244
-  servername: oracle.hdgame.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d

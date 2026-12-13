@@ -551,16 +551,26 @@ proxies:
     headers:
       Host: d17ttua58dfmz.cloudfront.net
     path: /stream
-- name: 8|🇯🇵JP_78
-  password: JA96378052
-  port: 443
-  server: 54.178.60.95
-  type: trojan
-- name: 8|🇯🇵JP_79
+- name: 8|🇯🇵JP_67
   password: ND91608427
   port: 443
   server: 18.179.31.199
   type: trojan
+- name: 8|🇯🇵JP_68
+  password: JA96378052
+  port: 443
+  server: 54.178.60.95
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 15|D🔴🇯🇵hos[🤖💬🎵🎞️]_dokng.com_73d2a...
+  network: ws
+  port: 12356
+  server: 168.110.21.56
+  type: vmess
+  uuid: 1e13233d-cffb-4674-b691-31e27e9a50b4
+  ws-opts:
+    path: /1e13233d-cffb-4674-b691-31e27e9a50b4-vm
 - alterId: 0
   cipher: auto
   name: 19|日本 001
@@ -908,6 +918,20 @@ proxies:
   cipher: auto
   name: 19|日本 035
   network: ws
+  port: 443
+  server: fullaccesstojapannetsubnode1.azurewebsites.net
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
+  ws-opts:
+    headers:
+      Host: fullaccesstojapannetsubnode1.azurewebsites.net
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: 19|日本 036
+  network: ws
   port: 80
   server: 103.35.188.226
   skip-cert-verify: true
@@ -919,7 +943,63 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: 19|日本 036
+  name: 19|日本 039
+  network: ws
+  port: 443
+  server: 146.56.162.25
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+  ws-opts:
+    headers:
+      Host: lg30.cfcdn3.xyz
+    path: /ray
+- alterId: 0
+  cipher: auto
+  name: 19|日本 040
+  network: ws
+  port: 443
+  server: 172.105.223.136
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 8964ea79-1422-460e-b6e2-a16e83a22aab
+  ws-opts:
+    headers:
+      Host: www.microsoft.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 19|日本 041
+  network: ws
+  port: 443
+  server: 124.156.225.184
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 7a010436-7b4a-4e65-ade4-844ba074ad58
+  ws-opts:
+    headers:
+      Host: azjp.pengui.xyz
+    path: /
+- alterId: 4
+  cipher: auto
+  name: 19|日本 042
+  network: ws
+  port: 443
+  server: 202.61.141.130
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
+  ws-opts:
+    headers:
+      Host: 202.61.141.130
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 19|日本 054
   network: tcp
   port: 49499
   server: 139.162.125.97
@@ -928,7 +1008,7 @@ proxies:
   uuid: 3ce1d2e3-0e1b-4b00-921b-fcc0f8abe1f6
 - alterId: 0
   cipher: auto
-  name: 19|日本 037
+  name: 19|日本 055
   network: tcp
   port: 14935
   server: 167.179.111.237
@@ -1077,11 +1157,38 @@ proxies:
   sni: amazed-mako.rooster465.autos
   type: trojan
   udp: true
-- name: 27|🇯🇵 日本 | JPN
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  port: 27160
-  server: f01.fzvip1.com
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 27|🇯🇵 日本 | JPN
+  network: ws
+  port: 80
+  server: saas.sin.fan
   skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  tls: false
+  type: vmess
   udp: true
+  uuid: 08d8a02f-115b-484b-8055-14983e4add13
+  ws-opts:
+    headers:
+      Host: cf5.634193.xyz
+    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 27|🇯🇵 日本 | JPN 3
+  network: ws
+  port: 443
+  server: JP032007.ssgreen.org
+  servername: JP032007.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: e029b04a-411f-4ab6-be52-a69ae6c5f749
+  ws-opts:
+    headers:
+      Host: JP032007.ssgreen.org
+    path: /wes

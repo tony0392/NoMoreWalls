@@ -593,15 +593,10 @@ proxies:
     headers:
       Host: mia7.pages.dev
     path: /TG:@MiaChatChannel
-- name: 8|🇸🇬SG_223
+- name: 8|🇸🇬SG_242
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  type: trojan
-- name: 8|🇸🇬SG_224
-  password: IQ68037294
-  port: 443
-  server: endless-kiwi.rooster465.autos
   type: trojan
 - client-fingerprint: chrome
   name: 13|🇬SG新加坡丨yoyapai.com
@@ -659,7 +654,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 14|SG新加坡(mibei77.com 米贝节点分享) (3)
+  name: 14,25|🇸🇬 新加坡3|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.209
@@ -669,11 +664,11 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 14|SG新加坡(mibei77.com 米贝节点分享) (4)
+  name: 14,25|🇸🇬 新加坡|@ripaojiedian
   port: 1270
   server: 158.173.142.208
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -937,6 +932,15 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 19|新加坡 012
+  network: tcp
+  port: 47630
+  server: 43.228.126.187
+  skip-cert-verify: true
+  type: vmess
+  uuid: 9e5c6ebf-35f9-49a3-9f12-cba2b7cdbccb
+- alterId: 0
+  cipher: auto
+  name: 19|新加坡 013
   network: ws
   port: 16737
   server: 139.180.211.152
@@ -949,7 +953,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 19|新加坡 013
+  name: 19|新加坡 014
   network: ws
   port: 18063
   server: 139.180.211.152
@@ -960,17 +964,60 @@ proxies:
     headers:
       Host: m.zoom.us
     path: /Dialog Zoom
-- name: 19|新加坡 014
-  network: grpc
+- alterId: 1
+  cipher: auto
+  name: 19|新加坡 016
+  network: ws
+  port: 21888
+  server: 104.248.148.147
+  skip-cert-verify: true
+  type: vmess
+  uuid: ae7486f9-d7b7-4f26-97a0-dc5b093dfa89
+  ws-opts:
+    headers:
+      Host: 104.248.148.147
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 19|新加坡 017
+  network: ws
+  port: 80
+  server: 139.99.61.154
+  skip-cert-verify: true
+  type: vmess
+  uuid: 932a1f0d-f5ce-418d-8560-c88f53c534b9
+  ws-opts:
+    headers:
+      Host: 139.99.61.154
+    path: /vmess
+- alterId: 4
+  cipher: auto
+  name: 19|新加坡 018
+  network: ws
   port: 443
-  server: all.tellmethetrue.shop
-  servername: pqh23v8.hiddendom.shop
-  skip-cert-verify: false
-  tfo: false
+  server: 103.253.26.134
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: 401374e6-df77-41fb-f638-dad8184f175b
+  type: vmess
+  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
+  ws-opts:
+    headers:
+      Host: eeh7iewe.com
+    path: /ws
+- alterId: 4
+  cipher: auto
+  name: 19|新加坡 019
+  network: ws
+  port: 443
+  server: 103.253.26.20
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
+  ws-opts:
+    headers:
+      Host: zecjk.com
+    path: /ws
 - name: 23|新加坡[02]
   password: 4568465a-a435-4569-b3ab-7f606018474f
   port: 443
@@ -1133,15 +1180,26 @@ proxies:
     headers:
       Host: tw1.bbusxxxh.top
     path: '%2Fimages'
+- alterId: 0
+  cipher: auto
+  name: 25|🇸🇬 新加坡2|@ripaojiedian
+  port: 1270
+  server: 151.247.107.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 25|🇸🇬 新加坡|@ripaojiedian
+  name: 25|🇸🇬 新加坡4|@ripaojiedian
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.114.88
+  server: 178.83.114.43
   servername: cloudflare.com
   skip-cert-verify: true
   tfo: false
@@ -1475,17 +1533,12 @@ proxies:
   udp: true
   uuid: fab8ca81-80ea-445e-ba31-f900007c2e4e
   xudp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
   name: 27|🇸🇬 新加坡 | SGP
-  network: tcp
-  port: 21707
-  reality-opts:
-    public-key: OMD0pzaqVYJyVAqqlTPf96dfoXATAzsMI22Fn_sVxUY
-    short-id: 1c697c6cb495fb3e
-  server: www.cpminig.com
-  servername: live.douyin.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 014edac7-8c0f-47b1-9556-c0f5dac16d4c
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 13.228.25.1
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2

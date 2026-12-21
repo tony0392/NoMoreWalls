@@ -863,12 +863,12 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 13|🇭🇰HK香港丨yoyapai.com (10)
+  name: 13,25|🇭🇰 香港3|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
   servername: docs.microsoft.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: docs.microsoft.com
   tls: true
   type: anytls
@@ -944,38 +944,30 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 25|🇭🇰 香港2|@ripaojiedian
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.44.16
-  servername: cloudflare.com
+- name: 25|🇭🇰 香港1|@ripaojiedian
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  port: 27120
+  server: f01.fzvip1.com
   skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 25|🇭🇰 香港3|@ripaojiedian
+  name: 25|🇭🇰 香港2|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
     public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
     short-id: c6b71ca78e0b8edf
-  server: 191.223.39.92
+  server: 191.223.39.121
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 2d526093-4fbf-41aa-9cdd-34713ac568f1
+  uuid: 160f4020-4f32-4f6f-9d69-f45cd0089d49
 - client-fingerprint: chrome
   encryption: none
   name: 26|🇭🇰  | HKG
@@ -2279,38 +2271,13 @@ proxies:
   sni: 54e8635c-t9lmo0-tcm6ys-deip.hkt.east.wctype.com
   type: anytls
   udp: true
-- cipher: aes-256-gcm
+- auth: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
   name: 27|🇭🇰 香港 | HKG
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  port: 10612
-  server: 47.242.116.137
-  type: ss
+  password: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
+  port: 20000
+  ports: 20000-50000
+  server: 209.9.200.67
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 27|🇭🇰 香港 | HKG 2
-  network: tcp
-  port: 65478
-  reality-opts:
-    public-key: 7nob_Asl6aJ25npEotRH0QaWtjtEhLw5BIwz5JCjiDc
-    short-id: 4779af799d
-  server: helek.cpminig.com
-  servername: www.aia.com.hk
-  tls: true
-  type: vless
-  udp: true
-  uuid: f1c59600-f7cc-45ac-ab6f-47d54f28ef8b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 27|🇭🇰 香港 | HKG 3
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  server: 8.210.92.38
-  servername: www.ebay.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf

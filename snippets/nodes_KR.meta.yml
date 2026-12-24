@@ -40,6 +40,35 @@ proxies:
   udp: true
   uuid: 21629fa5-8a06-4c2c-bdaa-85a6fe5222d5
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 6|🇰🇷韩国丨yoyapai.com
+  port: 443
+  reality-opts:
+    public-key: fI-eoLmyyeYXgUHr2SWzHcwxkhxmDj2QBnivpUPYfVY
+    short-id: e3db542f549f5504
+  server: 52.141.0.244
+  servername: www.stanford.edu
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5822b465-036b-4a3b-89d0-b3e52ae20815
+- client-fingerprint: chrome
+  name: 6|🇰🇷KR韩国丨yoyapai.com
+  network: ws
+  port: 25524
+  server: 116.93.199.28
+  servername: ylnhh.cc.cd
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 14b02e2a-8930-4afb-8412-ea4a4954ca5b
+  ws-opts:
+    headers:
+      Host: ylnhh.cc.cd
+    path: /Telegram🇨🇳@WangCai2
+- client-fingerprint: chrome
   name: 13|🇷KR韩国丨yoyapai.com
   network: ws
   port: 25524
@@ -91,6 +120,7 @@ proxies:
   tls: false
   type: socks5
   username: Og%3D%3D
+  x-toolall-mihomo: true
 - client-fingerprint: chrome
   ech-opts:
     _dns: https://dns.alidns.com/dns-query
@@ -312,22 +342,33 @@ proxies:
     headers:
       Host: mizban888.servecounterstrike.com
     path: /
-- flow: ''
+- alterId: 1
+  cipher: auto
   name: 19|韩国 018
   network: ws
-  port: 11181
-  server: 125.187.120.122
-  servername: kejiland.freewarp.eu.org
+  port: 8888
+  server: 54.180.96.67
   skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b65f4df7-f6af-42b2-877a-cef33f21675e
+  type: vmess
+  uuid: ae7486f9-d7b7-4f26-97a0-dc5b093dfa89
   ws-opts:
     headers:
-      Host: kejiland.freewarp.eu.org
-    path: /snippets/ip=proxyip.fxxk.dedyn.io:443?ed=2560
+      Host: 54.180.96.67
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 19|韩国 019
+  network: ws
+  port: 443
+  server: fullaccesstokoreannetsubnode1.azurewebsites.net
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
+  ws-opts:
+    headers:
+      Host: fullaccesstokoreannetsubnode1.azurewebsites.net
+    path: /ws
 - name: 23|韩国[01]
   password: 4568465a-a435-4569-b3ab-7f606018474f
   port: 443
@@ -868,3 +909,10 @@ proxies:
         (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
     path: /danfeng
   xudp: true
+- cipher: chacha20-ietf-poly1305
+  name: 27|🇰🇷 韩国 | KOR
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 43.203.181.82
+  type: ss
+  udp: true

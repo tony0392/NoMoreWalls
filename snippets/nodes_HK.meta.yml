@@ -780,12 +780,12 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 13,25|🇭🇰 香港3|@ripaojiedian
+  name: 13|🇭🇰HK香港丨yoyapai.com (10)
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
   servername: docs.microsoft.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: docs.microsoft.com
   tls: true
   type: anytls
@@ -895,29 +895,24 @@ proxies:
   type: vless
   udp: true
   uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-- name: 15|D🔴🇭🇰hos_dokng.com_f050c4a1
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
-- name: 15|D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_72f6c...
-  password: 'null'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 15|A🟢🇭🇰res[🔮🧩🎵🎞️]_dokng.com_7c3a6...
+  network: tcp
   port: 443
-  server: fan.240104.xyz
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+  server: 213.110.70.181
+  servername: addons.mozilla.org
   tls: true
-  type: http
-  username: 'null'
-- name: 15|D🔴🇭🇰hos_dokng.com_c7ff13cd
-  password: '!!str 888888'
-  port: 5555
-  server: 8.210.165.193
-  type: socks5
-  username: '888888'
-- name: 15|C🟠🇭🇰hos_dokng.com_77cc46e4
+  type: vless
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  x-toolall-mihomo: true
+- name: 15|C🟠🇭🇰hos_dokng.com_5800c22b
   password: '!!str 6666'
   port: 6666
-  server: 8.210.222.7
+  server: 8.210.157.145
   type: socks5
   username: '6666'
 - name: 23|香港[01]
@@ -966,27 +961,18 @@ proxies:
   flow: xtls-rprx-vision
   name: 25|🇭🇰 香港|@ripaojiedian
   network: tcp
-  port: 443
+  port: 24131
   reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.79
-  servername: www.17173.com
+    public-key: mZxHSiPzHlbjaams2N3x-R9sEGjsfnQyMpR2XWg2KmU
+    short-id: '88112784'
+  server: hk-2.fzvip1.com
+  servername: www.lamer.com.hk
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: a406f62a-d043-4660-8ea2-4501462e8032
-- client-fingerprint: chrome
-  name: 25|🇭🇰 香港2|@ripaojiedian
-  password: f3153267-c42e-44fc-ae94-b625701af006
-  port: 35754
-  server: 177.2.20.245
-  skip-cert-verify: true
-  sni: www.lamer.com
-  type: anytls
-  udp: true
+  uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
 - client-fingerprint: chrome
   encryption: none
   name: 26|🇭🇰  | HKG
@@ -2292,40 +2278,15 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   name: 27|🇭🇰 香港 | HKG
-  network: tcp
-  port: 21003
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: eb9539689690d35c
-  server: 103.238.227.211
-  servername: www.cloudflare.com
-  tls: true
+  network: ws
+  port: 48826
+  server: 202.85.53.7
+  servername: 202.85.53.7
+  tls: false
   type: vless
   udp: true
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- client-fingerprint: chrome
-  name: 27|🇭🇰 香港 | HKG 2
-  network: tcp
-  port: 21004
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: 2f34703f16523c80
-  server: 103.238.227.211
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- client-fingerprint: chrome
-  name: 27|🇭🇰 香港 | HKG 3
-  network: tcp
-  port: 21001
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: b6dfd5c750351c57
-  server: 103.238.227.211
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: /?ed=2560

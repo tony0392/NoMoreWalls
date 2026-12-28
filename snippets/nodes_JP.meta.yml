@@ -689,20 +689,10 @@ proxies:
   type: vless
   udp: true
   uuid: 0afc6426-606c-48e7-bd70-3c424a416842
-- name: 8|🇯🇵 JP_181
-  password: UX82473651
-  port: 443
-  server: 13.230.139.12
-  type: trojan
-- name: 8|🇯🇵JP_182
+- name: 8|🇯🇵JP_162
   password: ND91608427
   port: 443
   server: 18.179.31.199
-  type: trojan
-- name: 8|🇯🇵JP_183
-  password: ND91608427
-  port: 443
-  server: happy-mutt.rooster465.autos
   type: trojan
 - name: 13|JP丨yoyapai.com
   network: ws
@@ -918,102 +908,152 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 15|A🟢🇯🇵res[🤖💬🔮🧩]_dokng.com_4865ed...
+  password: 7435d9dc-af4e-4e81-a3d8-97750a428fa7
+  port: 56777
+  server: 177.0.139.170
+  skip-cert-verify: true
+  sni: www.lamer.com.jp
+  type: anytls
+  udp: true
+  x-toolall-mihomo: true
 - name: 15|C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284...
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 15|D🔴🇯🇵hos[🤖💬🔮🧩]_dokng.com_22a68b...
+- name: 15|C🟠🇯🇵hos[🤖💬🧩🎵]_dokng.com_351d19...
+  network: ws
+  port: 52923
+  server: 140.245.91.236
+  type: vless
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  ws-opts:
+    headers:
+      host: 140.245.91.236:52923
+    path: /
+- name: 15|U⚪🏳️ukn_dokng.com_3339b00b
+  network: ws
   port: 443
-  reality-opts:
-    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
-    short-id: cb8f5700dbc2f15f
-  server: 88.216.193.165
-  servername: jp.bvps.cloud
+  server: x.jimobenpao.com
+  servername: x.jimobenpao.com
   tls: true
   type: vless
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      host: x.jimobenpao.com
+    path: /
+- name: 15|A🟢🇯🇵res[🤖💬🔮🎵]_dokng.com_c88e85...
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 15|D🔴🇯🇵hos[🤖💬🧩📺]_dokng.com_b7d971...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
+    short-id: 9b1813e63f474741
+  server: 103.204.174.80
+  servername: gateway.icloud.com
+  tls: true
+  type: vless
+  uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
   x-toolall-mihomo: true
-- name: 15|D🔴🇯🇵mob[🤖💬🔮🎵]_dokng.com_52ae6d...
-  password: ''
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 15|C🟠🇯🇵hos[🤖💬🧩🎵]_dokng.com_e26366...
+  network: tcp
+  port: 22
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: 814461672b42cf54
+  server: node2.565651.xyz
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  uuid: 5fdf9447-06e8-46a9-9cd2-67e949f32f17
+  x-toolall-mihomo: true
+- name: 15|A🟢🇯🇵res[🤖💬🔮🧩]_dokng.com_b7bea0...
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  sni: jpgmo102-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 15|C🟠🇯🇵hos[🤖💬🧩🎵]_dokng.com_30abe0...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: e295fe30ac8e9c41
+  server: node2.565651.xyz
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 15|C🟠🇯🇵hos[🤖💬🔮🧩]_dokng.com_640f49...
+  port: 443
+  reality-opts:
+    public-key: BrviUqqkyWBgfB9QAouW-Te4F6MG23B5LkFTEIr7znU
+    short-id: c6d4905edf82fff7
+  server: 31.76.91.127
+  servername: 8.8.8.8
+  tls: true
+  type: vless
+  uuid: 90f63942-02d5-478c-bc7f-039f8ba6fdd9
+  x-toolall-mihomo: true
+- name: 15|U⚪🇯🇵ukn_dokng.com_4900a88a
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+- name: 15|D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9fae45...
+  port: 443
+  server: fan.587475.xyz
+  sni: fan.587475.xyz
+  tls: true
+  type: http
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 15|A🟢🇯🇵res[🤖💬🔮🎵]_dokng.com_f6c4da...
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: NM9noyeTi5SKN77e51syM3p7FzovacWP_qUwlKqfKTw
+    short-id: a26069da
+  server: 209.248.46.191
+  servername: www.python.org
+  tls: true
+  type: vless
+  uuid: 01031a63-071e-4f08-be37-1cfd2ff60f4c
+  x-toolall-mihomo: true
+- name: 15|D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_eaa124...
   port: 443
   server: fan.571589.xyz
   skip-cert-verify: true
   sni: fan.571589.xyz
   tls: true
   type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 15|D🔴🇯🇵hos_dokng.com_08b43c94
-  password: ZWCdC3C1
-  port: 42000
-  server: 103.248.150.166
-  type: socks5
-  username: x0dM1dTw
-- name: 15|D🔴🇯🇵hos[🎵]_dokng.com_736d60c9
+- name: 15|D🔴🇯🇵hos_dokng.com_736d60c9
   password: EGJDy5Kg
   port: 42000
   server: 103.248.150.66
-  sub_tag: R002-260618
   type: socks5
-  udp: true
   username: paZFN3JA
-  x-toolall-mihomo: true
-- name: 15|D🔴🇯🇵hos_dokng.com_f7ab4083
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
-  type: socks5
-  username: tB4vN7qP
-- alterId: 0
-  cipher: auto
-  name: 19|日本 001
-  network: ws
-  port: 443
-  server: 92.38.178.93
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: 92.38.178.93
-    path: linkvws
-- alterId: 0
-  cipher: auto
-  name: 19|日本 002
-  network: ws
-  port: 80
-  server: 103.35.188.226
-  skip-cert-verify: true
-  type: vmess
-  uuid: 098e7cdd-03b4-435d-8c41-ea608fa637c2
-  ws-opts:
-    headers:
-      Host: 103.35.188.226
-    path: /vmess
-- alterId: 0
-  cipher: auto
-  name: 19|日本 003
-  network: tcp
-  port: 49499
-  server: 139.162.125.97
-  skip-cert-verify: true
-  type: vmess
-  uuid: 3ce1d2e3-0e1b-4b00-921b-fcc0f8abe1f6
-- alterId: 0
-  cipher: auto
-  name: 19|日本 004
-  network: tcp
-  port: 14935
-  server: 167.179.111.237
-  skip-cert-verify: true
-  type: vmess
-  uuid: e961894f-8e90-472f-98d3-09402e4be453
 - client-fingerprint: chrome
   name: 25|🇯🇵 日本3|@ripaojiedian
   network: ws
@@ -1029,46 +1069,6 @@ proxies:
   type: vless
   udp: true
   uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: 25|🇯🇵 日本4|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: 25|🇯🇵 日本1|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: 9dde1fdb
-  server: 45.76.100.165
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -1095,40 +1095,20 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: 25|🇯🇵 日本5|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
-    short-id: 83fcd6d1
-  server: 139.162.91.209
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
   name: 25|🇯🇵 日本|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
-    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
-    short-id: 04bc2d25
-  server: 139.162.91.235
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  server: 45.63.127.213
   servername: itunes.apple.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -1136,20 +1116,49 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 25|🇯🇵 日本6|@ripaojiedian
+  name: 25|🇯🇵 日本1|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  server: 172.81.96.29
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: 8cba9f8699227340
+  server: 107.148.1.50
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
+  uuid: e44d8223-c60d-46bc-a883-582d46c10901
+- client-fingerprint: chrome
+  name: 25|🇯🇵 日本4|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: YigVjZM7shZRIv-4kkLY2M8R6H5wTRgK75IPpDMPr3w
+    short-id: a7b8e87d
+  server: 172.105.239.77
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0afbb9b0-ecec-4ff2-b083-00b322a50b58
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: 25|🇯🇵 日本5|@ripaojiedian
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  port: 24160
+  server: jp-1.fzvip1.com
+  skip-cert-verify: true
+  sni: www.mihoyo.com
+  type: anytls
+  udp: true
 - name: 26|🟢🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001...
   password: C79F45C4-3A2A-2FC5-5DC7-B9DD307945F7
   port: 20033
@@ -1434,12 +1443,13 @@ proxies:
   tls: true
   type: http
   username: b4e40aa2-74a1-11ed-b0b5-f23c9164ca5d
-- cipher: aes-256-gcm
-  name: 27|🇳🇬 尼日利亚 | NGA
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 31.57.98.9
-  type: ss
+- name: 28|JP_speednode_0046
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
   udp: true
 - name: 28|JP_speednode_0047
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246

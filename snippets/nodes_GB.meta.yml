@@ -94,6 +94,25 @@ proxies:
   uuid: 90da514d-8888-4a53-912e-ac2981c8c6ee
   ws-opts:
     path: /8f2690e2d016
+- name: 8|🇬🇧GB_99
+  password: 11559103-9993-4d00-b599-d6bcd8db2197
+  port: 443
+  server: free-v7-09.elbrusway.online
+  sni: free-v7-09.elbrusway.online
+  type: trojan
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 12|英国+V2CROSS.COM
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.124
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 13|🇩🇪DE德国丨yoyapai.com (11)
@@ -147,54 +166,37 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: 15|A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_893ccc...
-  port: 825
-  server: 86.110.41.28
-  type: vless
-  uuid: d8b42cd5-b149-4356-9e61-111111111111
-- name: 15|A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_a593c2...
-  port: 7137
-  server: 06harp457mtsgfj17h36h74aptt4nrvp66l48bje3f7kq5vvek5glrgask.by-us-fmt-5-edge-7.bringyour.com
+- client-fingerprint: chrome
+  encryption: none
+  name: 19|英国 001
+  network: xhttp
+  port: 443
+  server: es1.efv.me
+  servername: es1.efv.me
+  skip-cert-verify: false
   tls: true
-  type: http
-- name: 15|A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_4d5f96...
-  port: 837
-  server: 86.110.41.28
   type: vless
-  uuid: d8b42cd5-b149-4356-9e61-444444444444
-- alterId: 0
-  cipher: auto
-  name: 15|D🔴🇬🇧hos[🤖🔮🧩🎵]_dokng.com_f72681...
-  network: ws
-  port: 16645
-  server: t6c4u.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
   ws-opts:
     headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
-- name: 15|D🔴🇬🇧hos[🤖💬🎵🎮]_dokng.com_c64a93...
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 206.189.118.214
-  sni: cebd76d6.acsnet.co
-  tls: true
-  type: http
-  username: testuser1
+      Host: es1.efv.me
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
 - client-fingerprint: firefox
-  name: 15|U⚪🇬🇧ukn[🤖💬🔮🎮]_dokng.com_682d8a...
-  network: tcp
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: sync.v1.Events
+  name: 19|英国 002
+  network: grpc
   port: 443
-  server: gb.puflino.com
-  servername: gb.slopworks.co.uk
+  server: 31.76.109.227
+  servername: node3.gleb.space
   tls: true
   type: vless
-  uuid: 23692a81-6732-4a36-ba57-1dac59250096
-  x-toolall-mihomo: true
+  udp: true
+  uuid: 1c080f73-0f4b-4539-bf6b-e0ce97347cbf
 - alterId: 0
   cipher: auto
-  name: 19|英国 001
+  name: 19|英国 003
   network: ws
   port: 23451
   server: frankfurt.faforex.eu.org
@@ -206,74 +208,1232 @@ proxies:
     headers:
       Host: us-new03.daluquan.top
     path: /itdog?ed=2560
-- name: 19|英国 002
-  network: tcp
-  password: 20bc0771-1fde-45ee-8052-3c26249c43dc
-  port: 34865
-  server: 144.24.4.176
-  sni: zurich.678789.xyz
-  type: trojan
-- name: 19|英国 003
-  network: grpc
-  port: 8880
-  server: 84.246.85.62
-  skip-cert-verify: false
-  tfo: false
+- alterId: 64
+  cipher: auto
+  name: 19|英国 004
+  network: h2
+  port: 443
+  server: 51.15.119.36
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: df0680ca-e43c-498d-ed86-8e196eedd012
-- name: 19|英国 004
-  network: tcp
-  port: 1012
-  server: 91.84.113.124
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: ef475e23-17d8-44b1-a19e-438ba5d7e6d1
+  type: vmess
+  uuid: 05b6b25b-bb5d-4dcd-9710-31e374ffa584
 - alterId: 0
   cipher: auto
-  name: 19|英国 005
+  name: 19|英国 007
+  network: ws
+  port: 443
+  server: 185.162.228.228
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  ws-opts:
+    headers:
+      Host: lg1.trump2023.us
+    path: /ECTCJ0DF
+- alterId: 0
+  cipher: auto
+  name: 19|英国 008
+  network: ws
+  port: 443
+  server: 185.162.228.110
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
+  ws-opts:
+    headers:
+      Host: oplg1.cfcdn2.xyz
+    path: /AUIKN8AU
+- alterId: 0
+  cipher: auto
+  name: 19|英国 009
+  network: ws
+  port: 443
+  server: 185.162.228.230
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  ws-opts:
+    headers:
+      Host: lg10.cfcdn1.xyz
+    path: /A2DJOPFT
+- alterId: 4
+  cipher: auto
+  name: 19|英国 010
+  network: ws
+  port: 443
+  server: 146.70.46.68
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
+  ws-opts:
+    headers:
+      Host: uk-manchester.eiw2eemo.com
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: 19|英国 011
+  network: grpc
+  port: 443
+  server: 146.70.158.111
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 11ae0edd-2f63-4495-8683-037abbda9986
+- alterId: 64
+  cipher: auto
+  name: 19|英国 012
   network: tcp
-  port: 45317
-  server: 46.250.234.32
+  port: 23325
+  server: 31.76.11.83
   skip-cert-verify: true
   type: vmess
-  uuid: b2836369-220b-4840-80c4-8cf904c735ee
-- client-fingerprint: chrome
-  name: '24|未命名 #25'
-  network: vless
-  port: 443
-  reality-opts:
-    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
-    short-id: 3c139a393c813a
-  server: uk.soonteam.online
-  servername: mongodb.com
+  uuid: 3dff544a-379e-41f9-95d9-4b95a8e4026e
+- alterId: 0
+  cipher: auto
+  name: 19|英国 013
+  network: tcp
+  port: 11371
+  server: 82.153.62.78
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 014
+  network: tcp
+  port: 8080
+  server: muivpn1.iyooz.ir
+  skip-cert-verify: true
+  type: vmess
+  uuid: 86650ab4-4b00-40e8-b70c-e4b18c0bd436
+- alterId: 0
+  cipher: auto
+  name: 19|英国 015
+  network: tcp
+  port: 11371
+  server: 87.86.208.15
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 016
+  network: tcp
+  port: 1270
+  server: 82.153.62.26
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 017
+  network: tcp
+  port: 1270
+  server: 82.153.62.116
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 018
+  network: tcp
+  port: 11371
+  server: 82.153.62.133
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 019
+  network: tcp
+  port: 1270
+  server: 82.153.62.153
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 020
+  network: tcp
+  port: 11371
+  server: 82.153.62.178
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 021
+  network: tcp
+  port: 11371
+  server: 82.153.62.187
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 022
+  network: tcp
+  port: 1270
+  server: 82.153.62.189
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 023
+  network: tcp
+  port: 1270
+  server: 82.153.62.180
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 024
+  network: tcp
+  port: 11371
+  server: 82.153.62.33
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 025
+  network: tcp
+  port: 1270
+  server: 82.153.62.44
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 026
+  network: tcp
+  port: 1270
+  server: 82.153.62.53
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 027
+  network: tcp
+  port: 1270
+  server: 82.153.62.80
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 028
+  network: tcp
+  port: 11371
+  server: 82.153.62.87
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 029
+  network: tcp
+  port: 1270
+  server: 82.153.62.89
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 030
+  network: tcp
+  port: 11371
+  server: 82.23.165.69
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 031
+  network: tcp
+  port: 1270
+  server: 82.23.165.71
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 032
+  network: tcp
+  port: 42188
+  server: x18.topspeedarash.com
+  skip-cert-verify: true
+  type: vmess
+  uuid: c34c20c5-b70c-4b8a-ac53-ef660e491382
+- alterId: 0
+  cipher: auto
+  name: 19|英国 033
+  network: tcp
+  port: 1270
+  server: 82.110.60.26
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 034
+  network: tcp
+  port: 1270
+  server: 82.152.192.177
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 035
+  network: tcp
+  port: 1270
+  server: 82.152.192.217
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 036
+  network: tcp
+  port: 1270
+  server: 82.153.62.171
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 037
+  network: tcp
+  port: 11371
+  server: 87.82.61.87
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 038
+  network: tcp
+  port: 1270
+  server: 82.47.142.17
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 039
+  network: tcp
+  port: 1270
+  server: 82.47.142.8
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 040
+  network: tcp
+  port: 1270
+  server: 82.110.49.17
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 041
+  network: tcp
+  port: 1270
+  server: 188.221.171.8
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 042
+  network: tcp
+  port: 11371
+  server: 82.153.62.60
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 043
+  network: tcp
+  port: 1270
+  server: 82.153.62.62
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 044
+  network: tcp
+  port: 22366
+  server: 31.76.11.83
+  skip-cert-verify: true
+  type: vmess
+  uuid: 632cfa69-ae00-49d1-81e0-554979d1e9fa
+- alterId: '0'
+  cipher: auto
+  name: '19,26|🔴🇺🇸[🎬🤖📺🎭]_github.com/Ruk1ng001... #19'
+  network: tcp
+  port: 180
+  server: 82.198.246.97
+  skip-cert-verify: false
   tls: false
+  type: vmess
+  udp: true
+  uuid: d13fc2f5-3e05-4795-81eb-44143a09e552
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 19|英国 046
+  network: tcp
+  port: 180
+  server: 82.198.246.250
+  skip-cert-verify: true
+  type: vmess
+  uuid: d13fc2f5-3e05-4795-81eb-44143a09e552
+- alterId: 0
+  cipher: auto
+  name: 19|英国 047
+  network: tcp
+  port: 11371
+  server: 82.22.99.6
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 048
+  network: tcp
+  port: 11371
+  server: 87.86.208.6
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 049
+  network: tcp
+  port: 11371
+  server: 82.152.192.167
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 050
+  network: tcp
+  port: 1270
+  server: 82.153.62.107
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 051
+  network: tcp
+  port: 11371
+  server: 82.153.62.114
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 052
+  network: tcp
+  port: 1270
+  server: 82.153.62.144
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 053
+  network: tcp
+  port: 11371
+  server: 82.153.62.151
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 054
+  network: tcp
+  port: 11371
+  server: 82.153.62.169
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 055
+  network: tcp
+  port: 11371
+  server: 82.153.62.24
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 056
+  network: tcp
+  port: 1270
+  server: 82.153.62.35
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 057
+  network: tcp
+  port: 11371
+  server: 82.153.62.42
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 058
+  network: tcp
+  port: 11371
+  server: 82.153.62.6
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 059
+  network: tcp
+  port: 11371
+  server: 82.153.62.69
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 060
+  network: tcp
+  port: 1270
+  server: 82.153.62.8
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 061
+  network: tcp
+  port: 11371
+  server: 82.153.62.96
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 062
+  network: tcp
+  port: 1270
+  server: 82.153.62.98
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 063
+  network: tcp
+  port: 1270
+  server: 83.245.45.8
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 064
+  network: tcp
+  port: 11371
+  server: 87.82.206.15
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 065
+  network: tcp
+  port: 1270
+  server: 95.177.109.36
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 066
+  network: tcp
+  port: 1270
+  server: 185.176.204.17
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 067
+  network: tcp
+  port: 1270
+  server: 217.79.119.67
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 068
+  network: tcp
+  port: 1270
+  server: 31.77.117.17
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 069
+  network: tcp
+  port: 11371
+  server: 31.77.118.6
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 070
+  network: tcp
+  port: 11371
+  server: leviko-at9219.shopingggg.ir
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 071
+  network: tcp
+  port: 1270
+  server: leviko-de2826.shopingggg.ir
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|英国 072
+  network: tcp
+  port: 80
+  server: onyxvpn.cv
+  skip-cert-verify: true
+  type: vmess
+  uuid: 8204da81-130d-4236-881a-5c99d44a41e3
+- name: 19|英国 073
+  network: tcp
+  port: 443
+  server: 136.148.83.70
+  servername: aszbk-ru-78dc.my-fade.cloud
+  skip-cert-verify: false
+  tfo: false
+  tls: true
   type: vless
-  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  udp: true
+  uuid: 00000000-0000-0001-0000-000000000000
+- client-fingerprint: chrome
+  name: 19|英国 074
+  network: xhttp
+  port: 443
+  server: assets.onecloudtraining.com
+  servername: assets.onecloudtraining.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0ad875ef-b751-46e3-aa89-e1ae20e43bcc
+- client-fingerprint: chrome
+  name: 19|英国 075
+  network: xhttp
+  port: 443
+  server: download.onecloudtraining.com
+  servername: download.onecloudtraining.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0ad875ef-b751-46e3-aa89-e1ae20e43bcc
+- client-fingerprint: chrome
+  name: 19|英国 076
+  network: xhttp
+  port: 443
+  server: fetch.onecloudtraining.com
+  servername: fetch.onecloudtraining.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0ad875ef-b751-46e3-aa89-e1ae20e43bcc
+- client-fingerprint: chrome
+  name: 19|英国 077
+  network: xhttp
+  port: 443
+  server: us.onecloudtraining.com
+  servername: us.onecloudtraining.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0ad875ef-b751-46e3-aa89-e1ae20e43bcc
+- client-fingerprint: chrome
+  name: 19|英国 078
+  network: xhttp
+  port: 2083
+  server: cnm.gafegep.ir
+  servername: cdn.altheora.ir
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 10b2789d-0241-4a2a-a00e-cd77f87a2cb8
+- client-fingerprint: chrome
+  name: 19|英国 079
+  network: xhttp
+  port: 443
+  server: upset.nexulio.ir
+  servername: Bb1HPDfRA39g65kAo.zelmiko.ir
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 10b2789d-0241-4a2a-a00e-cd77f87a2cb8
+- name: 19|英国 080
+  network: tcp
+  port: 28110
+  server: 178.105.218.75
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 17a7a914-5199-4651-98ba-6c6909030e20
+- name: 19|英国 081
+  network: tcp
+  port: 22849
+  server: 31.76.11.83
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2e511783-125c-466b-925d-a9cd1c98e30e
+- client-fingerprint: chrome
+  name: 19|英国 082
+  network: ws
+  port: 443
+  server: 31.77.131.6
+  servername: nl6.mmgse.dynv6.net
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
   ws-opts:
     headers:
-      Host: www.speedtest.net
-    path: '%2Fe%40SoonTeam'
-- client-fingerprint: chrome
-  name: '24|未命名 #26'
-  network: vless
-  port: 443
-  reality-opts:
-    public-key: iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc
-    short-id: f441b1afebbdf5bc
-  server: 109.107.190.45
-  servername: cloudflarestatus.com
-  tls: false
+      Host: nl6.mmgse.dynv6.net
+    path: /e7b3f2a1
+- flow: xtls-rprx-vision
+  name: 19|英国 083
+  network: tcp
+  port: 12591
+  server: 31.76.27.151
+  skip-cert-verify: false
+  tfo: false
+  tls: true
   type: vless
-  uuid: 44b8fb29-a671-4662-194b-ff0f50865c83
+  udp: true
+  uuid: 31e19abc-cfda-4368-a80a-ea3429559668
+- client-fingerprint: chrome
+  name: 19|英国 084
+  network: xhttp
+  port: 8010
+  server: 31.76.30.224
+  servername: fi1.detectivegame.world
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+- client-fingerprint: chrome
+  name: 19|英国 085
+  network: xhttp
+  port: 8010
+  server: 31.76.30.253
+  servername: fi2.detectivegame.world
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 19|英国 086
+  network: tcp
+  port: 8443
+  server: 31.77.100.67
+  servername: edge.yoopiyo.ru
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
+- client-fingerprint: chrome
+  name: 19|英国 087
+  network: tcp
+  port: 443
+  server: 136.148.83.69
+  servername: szqbx-ru-77dc.my-fade.cloud
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
+- name: 19|英国 088
+  network: tcp
+  port: 8080
+  server: 212.74.39.214
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6bceb548-d9b6-461f-8e37-a5a7fbcdc2c8
+- name: 19|英国 089
+  network: ws
+  port: 443
+  server: 80.244.13.155
+  servername: 38zroke4ue9s.f4zhs8emuzgs.workers.dev
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7a657573-124c-3e03-4890-10f4660c3706
   ws-opts:
     headers:
-      Host: cloudflarestatus.com
-    path: '%2Fdata%2Fimport'
+      Host: 38zroke4ue9s.f4zhs8emuzgs.workers.dev
+    path: /stream/PANEL_ZEUS/10f4660c3706
+- client-fingerprint: chrome
+  name: 19|英国 090
+  network: xhttp
+  port: 8443
+  server: 31.77.30.169
+  servername: ee1.relayhub.icu
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+- client-fingerprint: chrome
+  name: 19|英国 091
+  network: ws
+  port: 443
+  server: 13.33.53.41
+  servername: wet.edgesim.site
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
+  ws-opts:
+    headers:
+      Host: wet.edgesim.site
+    path: /
+- client-fingerprint: chrome
+  name: 19|英国 092
+  network: ws
+  port: 443
+  server: 13.33.53.42
+  servername: wet.edgesim.site
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
+  ws-opts:
+    headers:
+      Host: wet.edgesim.site
+    path: /
+- name: 19|英国 093
+  network: tcp
+  port: 62145
+  server: 141.144.196.65
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fb65472-5957-4f64-ba2d-b5812b2f155a
+- client-fingerprint: chrome
+  name: 19|英国 094
+  network: grpc
+  port: 443
+  server: dl.megadrishto.com
+  servername: dl.megadrishto.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 95f85937-7b95-45c4-8d69-95da6a978569
+- name: 19|英国 095
+  network: tcp
+  port: 443
+  server: 193.58.119.134
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97d216c9-7561-45fa-fd67-e56fde36360b
+- name: 19|英国 096
+  network: tcp
+  port: 8020
+  server: 82.152.132.211
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 98042660-32ae-4fcd-bf3c-99b02ae8d047
+- client-fingerprint: chrome
+  name: 19|英国 097
+  network: ws
+  port: 443
+  server: 164.38.155.135
+  servername: alfi.yas-nowin.ir
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: alfi.yas-nowin.ir
+    path: /?ed=2048
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 19|英国 098
+  network: tcp
+  port: 52006
+  server: 31.77.227.10
+  servername: fr.setlisting.ru
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc659d88-a1e0-4c65-a49a-7b51b26a7a7f
+- name: 19|英国 099
+  network: ws
+  port: 8080
+  server: 141.11.45.214
+  servername: net.hostingdata.ir
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: be32aec6-9dde-4365-b574-2e0023462084
+  ws-opts:
+    headers:
+      Host: net.hostingdata.ir
+    path: /
+- client-fingerprint: chrome
+  name: 19|英国 100
+  network: ws
+  port: 8443
+  server: 80.47.13.5
+  servername: pl01.importmsk.org
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf52369e-108b-424a-b8fb-d6fd92bfd50f
+  ws-opts:
+    headers:
+      Host: pl01.importmsk.org
+    path: /api/v2/stream
+- client-fingerprint: chrome
+  name: 19|英国 101
+  network: ws
+  port: 8443
+  server: 45.12.19.163
+  servername: veylr.org
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: cc762291-9400-426b-893d-c946555e8686
+  ws-opts:
+    headers:
+      Host: veylr.org
+    path: /api/v2/events
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 19|英国 102
+  network: tcp
+  port: 8080
+  server: 2.31.216.133
+  servername: direct.tkteam-shop.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
+- name: 19|英国 103
+  network: tcp
+  port: 22224
+  server: 18.133.114.129
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 104
+  network: tcp
+  port: 22223
+  server: 3.10.27.76
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 105
+  network: tcp
+  port: 22222
+  server: 3.10.41.235
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 106
+  network: tcp
+  port: 22224
+  server: 3.10.41.235
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 107
+  network: tcp
+  port: 22222
+  server: 3.9.27.169
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 108
+  network: tcp
+  port: 22223
+  server: 3.9.27.169
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 109
+  network: tcp
+  port: 22224
+  server: 3.9.27.169
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 110
+  network: tcp
+  port: 22222
+  server: 35.177.158.16
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 111
+  network: tcp
+  port: 22222
+  server: 51.24.216.242
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 112
+  network: tcp
+  port: 22222
+  server: 52.56.164.238
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 113
+  network: tcp
+  port: 22223
+  server: 52.56.164.238
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 114
+  network: tcp
+  port: 22224
+  server: 52.56.164.238
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 19|英国 115
+  network: tcp
+  port: 25150
+  server: 31.76.11.83
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e676c6c8-44a8-4a1d-82cc-821a1f70f0c0
+- client-fingerprint: chrome
+  name: 19|英国 116
+  network: tcp
+  port: 443
+  server: amer.4x0.ir
+  servername: amer.4x0.ir
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec1ad754-4ac8-4ed2-af70-2994fa95b1ea
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 19|英国 117
+  network: tcp
+  port: 26448
+  server: 91.216.159.38
+  servername: op.morafest.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: fdb2094a-74d0-1514-66ae-d43426cc08e2
+- name: 19|英国 118
+  network: tcp
+  port: 80
+  server: 51.49.159.228
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ff1c539d-1ec9-43c6-855e-46167eed6a46
 - cipher: chacha20-ietf-poly1305
   country: 🇬GB
   name: 26|🇬🇧GB_25_1@24
@@ -363,20 +1523,6 @@ proxies:
   type: vless
   udp: true
   uuid: 06285b43-b428-4512-9e49-715154406d4a
-- client-fingerprint: firefox
-  name: 27|🇬🇧 英国 | GBR 3
-  network: xhttp
-  port: 443
-  server: media.lumenassets.top
-  servername: media.lumenassets.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
-  xhttp-opts:
-    host: media.lumenassets.top
-    mode: auto
-    path: /assets/2d7fabfa0608cc00
 - alterId: 0
   cipher: auto
   name: 28|GB_speednode_0024

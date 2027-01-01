@@ -152,23 +152,67 @@ proxies:
     headers:
       Host: fullaccesstokoreannetsubnode1.azurewebsites.net
     path: /ws
+- alterId: 0
+  cipher: auto
+  name: 19|韩国 004
+  network: tcp
+  port: 1270
+  server: 141.164.34.105
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 19|韩国 005
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  skip-cert-verify: true
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: kr02.a0a.xyz
+    path: /cctv13.m3u8
+- client-fingerprint: firefox
+  name: 19|韩国 006
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /flow=
+- client-fingerprint: firefox
+  name: 19|韩国 007
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /flow=
 - name: 23|韩国[01]
   password: 4568465a-a435-4569-b3ab-7f606018474f
   port: 443
   server: pop.ff34894a-296c-446f-af39-20b90947f3a7.heima360.cc
   skip-cert-verify: false
   type: trojan
-- name: 24|zhuhai.uk 🇰🇷韩国
-  network: ws
-  port: 443
-  server: 138.2.117.188
-  tls: false
-  type: vless
-  uuid: 313ea226-1bca-4f7b-b4a2-fbf0bbe470b3
-  ws-opts:
-    headers:
-      Host: 138.2.117.188
-    path: '%2F%3Fed%3D2560'
 - client-fingerprint: firefox
   name: 25|🇰🇷 韩国2|@ripaojiedian
   network: ws
@@ -184,23 +228,6 @@ proxies:
   ws-opts:
     headers:
       Host: firefly-free-nodes.pages.dev
-    path: /
-    v2ray-http-upgrade: false
-- client-fingerprint: firefox
-  name: 25|🇰🇷 韩国|@ripaojiedian
-  network: ws
-  port: 58337
-  server: 152.67.211.114
-  servername: firefly-free-nodes-91k.pages.dev
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
-  ws-opts:
-    headers:
-      Host: firefly-free-nodes-91k.pages.dev
     path: /
     v2ray-http-upgrade: false
 - name: 26|🔴🇰🇷_github.com/Ruk1ng001_5b8e1...
@@ -681,26 +708,27 @@ proxies:
         (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
     path: /danfeng
   xudp: true
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  name: 27|🇰🇷 韩国 | KOR
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 43.203.192.202
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 27|🇰🇷 韩国 | KOR 2
+  name: 27|🇰🇷 韩国 | KOR
   network: tcp
   port: 443
   reality-opts:
     public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
     short-id: e04a526b0b09c765
-  server: 43.203.192.202
-  servername: www.newlearnsoft.co.kr
+  server: 3.39.252.211
+  servername: weolt.weolbu.com
   tls: true
   type: vless
   udp: true
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- name: 27|🇰🇷 韩国 | KOR 2
+  network: ws
+  port: 443
+  server: 8.220.219.254
+  tls: false
+  type: vless
+  udp: true
+  uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
+  ws-opts:
+    path: /ws

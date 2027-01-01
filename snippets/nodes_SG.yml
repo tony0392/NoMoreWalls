@@ -648,15 +648,6 @@ proxies:
   cipher: auto
   name: 19|新加坡 009
   network: tcp
-  port: 10086
-  server: 195.133.135.238
-  skip-cert-verify: true
-  type: vmess
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-- alterId: 0
-  cipher: auto
-  name: 19|新加坡 010
-  network: tcp
   port: 47630
   server: 43.228.126.187
   skip-cert-verify: true
@@ -832,10 +823,21 @@ proxies:
       Host: aflzzul.meiquankongjian.com
     path: /564dfa20/
   xudp: true
-- cipher: chacha20-ietf-poly1305
-  name: 28|SG_speednode_0148
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 27|🇸🇬 新加坡 | SGP
+  network: ws
   port: 8443
-  server: 13.229.94.83
-  type: ss
+  server: sg2.spread-dev.com
+  servername: sg2.spread-dev.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
+  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
+  ws-opts:
+    headers:
+      Host: sg2.spread-dev.com
+    path: /a596c1dbbd730/
